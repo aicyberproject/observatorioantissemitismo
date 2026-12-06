@@ -2,15 +2,95 @@
  "esquema": "instantaneo-diario/1",
  "dia": "2026-12-06",
  "semana_iso": "2026-S49",
- "atualizado_em": "2026-12-06T03:07:30+00:00",
+ "atualizado_em": "2026-12-06T13:09:28+00:00",
  "fontes_consultadas": 21,
  "fontes_com_falha": [
   "The Times of Israel: HTTPError"
  ],
- "total": 75,
- "no_brasil": 18,
- "no_mundo": 57,
+ "total": 86,
+ "no_brasil": 21,
+ "no_mundo": 65,
  "itens": [
+  {
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPcTk0ZlZSUDJsb3lIcW4wWTdYcHNicVNYOGhsZ3hXY2tOUlkyaXZQWGJ0MmdEc00wcnRDMEE5Q3ltdnRFQk4zS3hQQ0NOV3V5blJWVGI0Y1NraUNmQW8zcF9WN2hBT0xkYXFfMmdPV3Rtb0kzeEVaQXkxWVA3dXZSUzBGSHp5TElOM2FQOWt2TXRBdEE?oc=5",
+   "fonte": "Yahoo",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-06T12:43:16+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-es",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNTVJYU25aM3VXZTNReWdRRVJXQ29sY3Z6cTlkZloyeVZDVkg3T0U2Smlyb19HeG9JbVB6eWRKekU3YUkzSXVQeXZlNS1nelh3SEdTNnlyR3R2MHZWZ014dTdoV3NEVmxuNDFsV1l5LU12RjNRLUpzaGN1QS13UnhRaDBpOUtLT2lSZXdIcTg2Qm5yX1daNnN2TnBXeEQ5aDJlWjJYbUxPemhQcm9IY1NTT0FDN1dFTnU2eFE2OWdpRllaVllHN1lwX3JVc2xGaVplSnlyVGFyZDJDeWItOXhVWlN6a0ViWDJIUmJSVFVnTm4?oc=5",
+   "fonte": "France 24",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-06T12:00:00+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-es",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://forward.com/news/866665/schumer-retirement-2028-israel-democrats/",
+   "fonte": "The Forward",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-06T11:27:21+00:00",
+   "via": null,
+   "feed": "fwd",
+   "categoria": "Imprensa especializada",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSmthUUROQ0NfRlZ3dFRtUG1POXZNOFdLd2Z0SDNMNHpJNW54RjUtdU0yM0g1ZTY0MHl6ajhaMlE3UzRsc3VtaTZ4X3lwTmduSzdOMl9Ick5wZVl2d05LSzNQV09UY2NSaDF5cTA2Sm5oMFpROXJ5OGhaSHZIZnF3Z2dBOXVGelBlLUVWZGJCWHNMSG9Ray1xc2J5X21PUy1FT2RkbE43N1pQLXZsb3N0ZmgxWTJzczZVTnc?oc=5",
+   "fonte": "VEJA RIO",
+   "escopo": "br",
+   "publicado_em": "2026-12-06T10:00:57+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-br",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOcFFHUHpwa3lPaXZidlpkandjQ3BOT081Yk8ydVB3UmRpbExMUGdCdUlBM0VCWV85dEVTN3lXR0JOQnBjYTF0TURIYnVkOUIteGZrYUlRVUFldlpkaXhuLW5tNWp1dHU2UUhQM2Nwck1MOHg3SGlReHd0WVhiUTN0U2JYSkZTYlQ0dDJv?oc=5",
+   "fonte": "Aurora Israel",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-06T09:14:01+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-es",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBSZWgxYkRSdXNlVnU1RnhYYkJvRnMybWxBeURqeVZGYTAya3VRYnlEVDhwejZDY0RBN3lPMUVGSUJxa3RjS1VxS2NfWDhuaU5CdDB4dmgtcW5yMDhqa0xtUF9YNDdvYmlIMFdQUnp1ajdHb21OMDJ6M0p6dDlSQQ?oc=5",
+   "fonte": "Poder360",
+   "escopo": "br",
+   "publicado_em": "2026-12-06T09:02:30+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-br",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPR0ZKSjItbC1ueGJ4cGozdTFrbE5ZbkVaU29ldUEzZWlVai1KdElvbmVpT1Mxc2JUd3JteHplbHBhQlBTOG1vNEZhbV82cTQtNmlscG5VTVVZOGZEeWRqbHdteDdjM1lWYVFWRkNfYmM1dEVZdF9KYm9Jb1U5TTlUWlV3VHZkVFRaZmIwaTlYVDVCdFpLNnR6RW84bXh6Y3o3Y1ZKU0F0RFpNN2twdnFma2JRTmFaSWFX?oc=5",
+   "fonte": "JNS",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-06T09:00:00+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-en",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdUFCSGZoUDgtMnA4cnlQTVloVndrcHpOaTRLMWFFSFFrN0wxblREaTBZRC1lN2xJTUdTNWlpc2Y0VnFSLUJWcy1NalJlZkhXcFc4VnF1eG91UjBwek5zWHlJLXpBRFlYaHQ2NVEtaEsyUkhwNllhZ0NuRldLcnp5ZFV2a3R4V0JjSTlkS25WUUZTYkQ0Ukg3UDdmT3htMVl5NW5PZ21OYVZxMnBkVC15VlZPVlVCSlXSAbwBQVVfeXFMTTZzZ3JkWWo3S2xfU3hLaTBUWlhRMGlrc0h0QWRoa0s0RjJmVENNTnZoYS1aUlY5R2hLM1pST1M0ZkMxQ2NFNEtrT24ybGZBVGkzWFdVWUpCUXJxM3V3Zk4wMzhnN2hYREljSzFQMEFvdEEtRUIzeE9xc1Q4cnU2cHRmTk51eVZtdFhvVlUyQWpNTUR6clJPMGpSY3ZWZVJYT001UjZZaTJvRVRYd1JSaG5tUGp4ZVVSQ3ZrbXE?oc=5",
+   "fonte": "The Times of Israel",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-06T04:27:14+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-en",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
   {
    "link": "https://www.jpost.com/diaspora/antisemitism/article-917217",
    "fonte": "The Jerusalem Post — Diaspora",
@@ -662,6 +742,16 @@
    "tema": "Notícia sobre antissemitismo e temas correlatos"
   },
   {
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRTNXZGFtaWhlXzBudGFGN1hxYkNkbXRETG5IbG9QeWc3aVFyYlhNQVBkdkNsX1Q4U2dJR2czZmthRnNxZmg4UlFXQW5EWGM4NTNxM05XWV81eGtNUTlZeWdMblNSOUVwS2pua0U1eU9wVHpSTHJZeTlibmlnYW91SWJza0J6b2MxMnFDdmdxcDQ4UEhhM1RaQ3Z6Q3h0S1UweDJRRkFHVTRfdw?oc=5",
+   "fonte": "Reuters",
+   "escopo": "mundo",
+   "publicado_em": "2026-11-17T08:00:00+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-en-leis",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
    "link": "https://standwithus.com/news/legal/national-jewish-advocacy-center-and-standwithus-take-legal-action-over-antisemitic-assault-outside-manhattan-israeli-restaurant/",
    "fonte": "StandWithUs",
    "escopo": "mundo",
@@ -722,6 +812,16 @@
    "tema": "Notícia sobre antissemitismo e temas correlatos"
   },
   {
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdm5IY2NZbklVTVV5bXJTT25MdFpZV0dBWmRfTmxmQjlZc0V6U3k5U1BfSm1Zdl9KNFJ2X0VyUS02RXBYS1FyV2tKeWNsLXA4NktBUWF3VU5zd2RXUkRrV2k3dmZvUmtzMHVDNnQ3T2Nta19FYUNvcHBQc3BDVWZOLWVrRmtvY19QbFk3Nl85YW5xV3JkX1BsMDlpbXB1RTFacFlBSWZ5U29Xb2htYmpHWkdZNEZTVW9i?oc=5",
+   "fonte": "O Jacaré",
+   "escopo": "br",
+   "publicado_em": "2026-10-30T07:00:00+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-br-justica",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNUlAxaFBFdXhUUFFvZEM3SUxDdk0xaTAxaG54YmFROEFlZkh0NU9GaVYybVI0dzA5aU1oNkxoblBrNm5rTUlCMHF0TVh0S0xCQWMxUE1peElLMy1mLVVPNVpHT1B0dndUeVBJV1A4SGZCbW5JSTdXNU9aajNuWjlUNF9OUkxsTVp0azAxSGhRM1BGSzRxM1QtZVJ6aTZVTWZCY045eVRkZno1T1duTnhKNHBWN0x3WHo2SGZ5c3RlV1habkJfb3FtbzZuTHhGVS0wOVE?oc=5",
    "fonte": "Alô Alô Bahia",
    "escopo": "br",
@@ -748,6 +848,16 @@
    "publicado_em": "2026-07-20T07:00:00+00:00",
    "via": "Google Notícias",
    "feed": "radar-br-justica",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPeU0xelpYZ2plbFFmU2dwVlhvbHN5clk5M3k1SGQ4aUR4NHFxOWVLSVRnODljR1FQU096S3haT2dFTFMwNHNIZzFJN1lUYVJwaEJkS21FaUJac01EQk9tUUo1dGNEU0N4X0I4V2J6MDJVWlAxQy1QUmpRaHB0YUNIeTNPMzcxMklwVkw1eG5ac2ZyOUVwamVxNE1nMHNVZjBscmlNeU91Z1hDSDZLV3Faa1BtRFM?oc=5",
+   "fonte": "Consejo de la Magistratura",
+   "escopo": "mundo",
+   "publicado_em": "2026-07-20T07:00:00+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-es",
    "categoria": "Radar por palavras-chave",
    "tema": "Notícia sobre antissemitismo e temas correlatos"
   },
