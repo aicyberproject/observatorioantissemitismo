@@ -2,16 +2,77 @@
  "esquema": "instantaneo-diario/1",
  "dia": "2026-12-17",
  "semana_iso": "2026-S51",
- "atualizado_em": "2026-12-17T18:54:34+00:00",
+ "atualizado_em": "2026-12-17T23:29:04+00:00",
  "fontes_consultadas": 21,
  "fontes_com_falha": [
   "The Times of Israel: HTTPError",
-  "Supremo Tribunal Federal: HTTPError"
+  "Supremo Tribunal Federal: HTTPError",
+  "Radar Europa — Antisémitisme: HTTPError"
  ],
- "total": 100,
- "no_brasil": 20,
- "no_mundo": 80,
+ "total": 110,
+ "no_brasil": 21,
+ "no_mundo": 89,
  "itens": [
+  {
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPVUdPeXh6UjhnaWltSVVpUThyVnVycEpMUHJBVnZIRXV1VHVoLTRocXdVMjBMYXhSSWdsc1dwYWZSOGpqVzl5Ykd3WWpMNkFJNWtsV0NndlNtUWYxSUpsdXFReUo3eEFBdFo0NEs5a2JyNkJJOHlNSVIwbUlTN21nd3BjTzJuUQ?oc=5",
+   "fonte": "Aurora Israel",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-17T22:04:01+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-es",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://jewishjournal.com/community/395158/jewish-national-fund-usa-breakfast-commemorates-operation-entebbe-and-celebrates-israel/",
+   "fonte": "Jewish Journal",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-17T21:05:39+00:00",
+   "via": null,
+   "feed": "jj",
+   "categoria": "Imprensa especializada",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://forward.com/fast-forward/869229/meet-dani-issacsohn-the-jewish-lawmaker-who-shattered-ohios-gop-supermajority/",
+   "fonte": "The Forward",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-17T20:01:36+00:00",
+   "via": null,
+   "feed": "fwd",
+   "categoria": "Imprensa especializada",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQYjZRdndHWlBBRk04ZzRoUFdlU1NpTFBkSHNzU0M5Wko2ZE9IUW9vMGRoV3NtZnFXbjhYeGZSTlNtV0h3M19vejlnOFRzYmdldHQ4bFdXUjdFeFRib3lGNUxPNXVOMlJoWF95c0V0RmFQbGNMSWpqdmRGaU0zV0RCTFpDcEU4dmx4TkFldE9HWnI4VWFvd3NuUGJlWElOY2F1N1V3VlBaa0ZnSXZYNU9iNDNYd1lzMDVURVBKRVVBSXoyckVqWXhoV3VFUQ?oc=5",
+   "fonte": "Cadena 3 Argentina",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-17T19:14:19+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-es",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://www.jta.org/2026/12/17/united-states/meet-dani-issacsohn-the-jewish-lawmaker-who-shattered-ohios-gop-supermajority",
+   "fonte": "Jewish Telegraphic Agency",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-17T19:07:21+00:00",
+   "via": null,
+   "feed": "jta",
+   "categoria": "Imprensa especializada",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://www.jta.org/2026/12/17/religion/schenectadys-last-orthodox-synagogue-prepares-to-shutter",
+   "fonte": "Jewish Telegraphic Agency",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-17T18:55:09+00:00",
+   "via": null,
+   "feed": "jta",
+   "categoria": "Imprensa especializada",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
   {
    "link": "https://forward.com/news/869028/tamara-h3-statement-ethan-klein-jewish/",
    "fonte": "The Forward",
@@ -29,6 +90,16 @@
    "publicado_em": "2026-12-17T18:42:06+00:00",
    "via": "Google Notícias",
    "feed": "radar-es",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNR0FzSFBuVGlOcUVhRDZBX19tOG5LR29vU0R4VnFMX3VGQnU3RjJjYmpwLTBqeUtiYV80dWE0aTNHTG5PR0RmWnl2ZW5mdXdwWEVwNXQ4NXdqMjN0eTJIVGhIelUyMVB1RTBuRGZRbTRwb1R1ZGd1LWV4X1l3Vk5MY3lBUEFtTGxZWk9QLVZzUy11ajhSTmNYaDV5MXVjYzRLOC1vZGEwdw?oc=5",
+   "fonte": "University Affairs",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-17T18:30:21+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-en",
    "categoria": "Radar por palavras-chave",
    "tema": "Notícia sobre antissemitismo e temas correlatos"
   },
@@ -113,6 +184,16 @@
    "tema": "Notícia sobre antissemitismo e temas correlatos"
   },
   {
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUGprbmw0eWRSbWxVWVJtcVNrMlR0dldWSS1sNzFpdWZDSXVLeFNfQk9TMlYtZzA1TmZjNXNoT0Zwc2QwQ2x5Zlk3cjU5bmJNVWphOWhiR21ZM2QxZkluVTVTS1FJSUNkci1MT081Ym1fcDBsQnhYR1pxZEZqWWdKMlJ5U2kwaGRnbG0zMFhJdkJlX3lWU3QxbEVBbkp1aGVrVnFKY2FEZS1ySXgwVWdlVXR3?oc=5",
+   "fonte": "The Independent",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-17T15:42:00+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-en-leis",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
    "link": "https://forward.com/culture/867328/charlie-brown-christmas-lee-mendelson-jewish-songwriter-christmastime-is-here/",
    "fonte": "The Forward",
    "escopo": "mundo",
@@ -127,6 +208,16 @@
    "fonte": "Jornal de Brasília",
    "escopo": "br",
    "publicado_em": "2026-12-17T14:50:34+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-br",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQTzRlUE5fcXFGeXFmRUpnVHBsNVotRzh0N28zZjcxcERtOVpJSk5oNlFSWjJDVVJRM1c2NGRKMU1BLUUyeUNTN1ZoQ2w2Z0s1TWxSWDh0ZE54MW5XeHlhb0dUVGw5d3BfaTVHZ1pXOTZQU1NQM2NuejFwV3g1Q0szdDBnd0JQbnNmYW0td3JlV05ZQ0Q1cF9JN3RPSE1BZlFkNjJxdmRqZlVaMlNJbWtlNlZidEdRQkNmQ2Vfa01nZFRVMWhYYndRdXVDMmJjYi1lMmxDaHNoa0dxSXc?oc=5",
+   "fonte": "UOL Notícias",
+   "escopo": "br",
+   "publicado_em": "2026-12-17T14:46:39+00:00",
    "via": "Google Notícias",
    "feed": "radar-br",
    "categoria": "Radar por palavras-chave",
@@ -169,6 +260,16 @@
    "publicado_em": "2026-12-17T08:54:08+00:00",
    "via": "Google Notícias",
    "feed": "radar-fr",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTHpPSkJnaTBOSm9MMnpvcGpINEdmZDdGQWVhLUh4MmVCRGlnUVR3bVdyZ1l5UnkyaUZjU05lZkNlcEQxWThhaU1sNkhrcXE3em0xMU5UWUhFenEwZ1RpVzI0a2VWOF95dEkxZTRZZG0zUjhWY2xTdEh3SVhyalpfdkd5RTNfRXdBWE54a2hIWjkwcV9xZkpJ?oc=5",
+   "fonte": "Jewish Insider",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-17T08:24:11+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-en",
    "categoria": "Radar por palavras-chave",
    "tema": "Notícia sobre antissemitismo e temas correlatos"
   },
