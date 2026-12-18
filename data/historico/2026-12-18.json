@@ -2,16 +2,86 @@
  "esquema": "instantaneo-diario/1",
  "dia": "2026-12-18",
  "semana_iso": "2026-S51",
- "atualizado_em": "2026-12-18T12:25:36+00:00",
+ "atualizado_em": "2026-12-18T18:43:54+00:00",
  "fontes_consultadas": 21,
  "fontes_com_falha": [
   "The Times of Israel: HTTPError",
   "Supremo Tribunal Federal: HTTPError"
  ],
- "total": 75,
+ "total": 83,
  "no_brasil": 18,
- "no_mundo": 57,
+ "no_mundo": 65,
  "itens": [
+  {
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPZ2hsV2Z1bVhDT21iYjZfQlVyX3VwZmNIcUw3VV9rZHQzOGd5TG1rNTVjMTRqMlFnYlZ1d0VKVTc1TzJqbWUyMEItdW5YTlE0b2RRclg2TzdFUmxad2hmWXpFYW1mX19ycThyOTNOT2JkWTRQV0FuRlBMT0N3aVFMYmdoelhBckpySGdwQW85YTFKZFpCam1QbkVrNWVGTW1lQWdUdzFiZjhHcVRwTW5xTGhwZUoxeUlQWGpvdmpBbFIybXFoM2dZSDBrVVREZDhvdFJNOEtSRElfR09qOTllcGtzVFc?oc=5",
+   "fonte": "Los Angeles Times",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-18T18:23:29+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-en",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://www.algemeiner.com/2026/12/18/jesse-eisenberg-inviting-world-poland-will-country-adopt-implement-antisemitism-strategy/",
+   "fonte": "The Algemeiner",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-18T17:18:35+00:00",
+   "via": null,
+   "feed": "alge",
+   "categoria": "Imprensa especializada",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNYndMWlFTd3NyOTJtb255Y3dRSms4ZnJHRDZMd2VRTjk4SUhsN2FZUkhRTWhmODVsVGotWG50X1hqWXJ0MVdwbnMtb0F5cGlGTE9fNU55Zk0tSng2Qkd3NmdIZkhtS3FaT1NRRjVJZjFiVWVGVXd5RW9fOVVqbndMa2M0ekd5TmVQeHJHNVlzYnRlYkxnUGJ2QWRGeHEwLU0tY0t5RnVxNFp1bGlUWk4wUkJvZHdyOXpNMUVjWHJkaUxlckNjd0N4TXdBSGt4LWhhOEpzSFU2QQ?oc=5",
+   "fonte": "franceinfo",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-18T17:11:40+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-fr",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNTW9BamZtVGZuTm5rVzktQVV6SzFWVXVoZjVaMFNlenRCN0NVbWhRRjVwUG1kSWRtel9NZFh3a2NDVm9BMmRDRTlCMUFPTWNRb0xuWm16S0NOQ0ExNVJ0NkdfME1XOHZHWFB3VlRHWG5YWXlWTXVOVHZ2UVFIX1VTcE44YmpQSkFzcFJZZzJTR2ppME9uUmMwWHVxLUNIdnlRc0dHRHQ4a3p0ZDda?oc=5",
+   "fonte": "Nieman Lab",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-18T15:37:47+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-en",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://combatantisemitism.org/government-and-policy/antisemitism-has-no-place-in-missouri-governor-mike-kehoe-holds-ceremonial-signing-for-bill-combating-jew-hatred-in-states-public-schools/",
+   "fonte": "Combat Antisemitism Movement",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-18T14:23:35+00:00",
+   "via": null,
+   "feed": "cam",
+   "categoria": "Observatórios e entidades",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://forward.com/opinion/869340/ten-commandments-supreme-court-texas-louisiana/",
+   "fonte": "The Forward",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-18T12:30:06+00:00",
+   "via": null,
+   "feed": "fwd",
+   "categoria": "Imprensa especializada",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPa3NHUDFYa1JWekxPMmtsVWdSa241M0FSeFd1T3ZMZjNQcWdkazkyYXNyN1NiOWo4cG14N2k5LU85TTBZaUhHYWhvS052WE92dmhQUmMzaDc1LWRsYmU0S0VoSmN6WE1FVklPaUk2ZEtGeU9oTlV3VnktN2lYY3RwVWtObHdkUkhZbzJ4OU5OMGkyREJqZmZwOFVzMA?oc=5",
+   "fonte": "Yahoo en Español Vida y Estilo",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-18T09:40:08+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-es",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
   {
    "link": "https://jewishjournal.com/events/movers-shakers/395186/l-a-jewish-film-fest-screening-jewish-educator-awards-luncheon-jewish-journal-gala/",
    "fonte": "Jewish Journal",
@@ -319,6 +389,16 @@
    "publicado_em": "2026-12-17T08:00:08+00:00",
    "via": "Google Notícias",
    "feed": "radar-fr",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOODhBd2tORFNKalRfbVZfRW1pN1BzYllqMURxQzU1OFhVcUlmblI3WnNyM3VhWVNyc2JwSk9fSXp6VlNTRVVxU0NPRHQxQ3RQQUNpeFlhZWw5TGNDVnpwTEliaU91eDd0b0FMbnYxQ1JZWjFRTGFOSDZXV3hoRHBRbzVOOFV5Z09yUU5TUDMyT1NLei1KRllyUGk1VmU1M2pBVGJYR1dkRVVSalZCQjh6RG5iMWRXVVVSN1RmdVJLOWVLNHA3Y3ViSVZTTEpxbkNJZms1Z29JeTZFM2thUDhLWVgyN05rLWdnRzYtY05IaXB6Zm1mcDUzLWxKXy1sQUJBcE5DczRrNjNKTU9nQjFqZUFlMExPVHN4UU1r?oc=5",
+   "fonte": "Combat Antisemitism Movement",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-17T08:00:00+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-en-leis",
    "categoria": "Radar por palavras-chave",
    "tema": "Notícia sobre antissemitismo e temas correlatos"
   },
