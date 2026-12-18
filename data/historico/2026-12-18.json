@@ -2,16 +2,88 @@
  "esquema": "instantaneo-diario/1",
  "dia": "2026-12-18",
  "semana_iso": "2026-S51",
- "atualizado_em": "2026-12-18T18:43:54+00:00",
+ "atualizado_em": "2026-12-18T23:30:00+00:00",
  "fontes_consultadas": 21,
  "fontes_com_falha": [
   "The Times of Israel: HTTPError",
-  "Supremo Tribunal Federal: HTTPError"
+  "Supremo Tribunal Federal: HTTPError",
+  "Radar Brasil — Judiciário e persecução penal: HTTPError",
+  "Radar Global — Leis, processos e prisões: HTTPError"
  ],
- "total": 83,
- "no_brasil": 18,
- "no_mundo": 65,
+ "total": 94,
+ "no_brasil": 20,
+ "no_mundo": 74,
  "itens": [
+  {
+   "link": "https://www.algemeiner.com/2026/12/18/paris-renames-square-honor-alfred-lucie-dreyfus-replacing-tribute-antisemitic-french-writer/",
+   "fonte": "The Algemeiner",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-18T22:11:19+00:00",
+   "via": null,
+   "feed": "alge",
+   "categoria": "Imprensa especializada",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://forward.com/fast-forward/869580/reform-judaism-is-moving-the-goalposts-on-israel-but-is-that-enough/",
+   "fonte": "The Forward",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-18T21:57:07+00:00",
+   "via": null,
+   "feed": "fwd",
+   "categoria": "Imprensa especializada",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://www.jta.org/2026/12/18/ny/a-magnificent-judaica-collection-auctioned-off-for-millions",
+   "fonte": "Jewish Telegraphic Agency",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-18T21:45:00+00:00",
+   "via": null,
+   "feed": "jta",
+   "categoria": "Imprensa especializada",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://standwithus.com/news/k-12/allderdice-student-urges-schools-to-confront-antisemitism/",
+   "fonte": "StandWithUs",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-18T21:30:14+00:00",
+   "via": null,
+   "feed": "swu",
+   "categoria": "Observatórios e entidades",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://www.jta.org/2026/12/18/united-states/reform-judaism-is-grappling-with-wider-viewpoints-on-israel-some-members-say-its-not-enough",
+   "fonte": "Jewish Telegraphic Agency",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-18T20:35:09+00:00",
+   "via": null,
+   "feed": "jta",
+   "categoria": "Imprensa especializada",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://www.jta.org/2026/12/18/global/frances-far-right-defends-attending-holocaust-survivors-tribute-over-her-familys-objections",
+   "fonte": "Jewish Telegraphic Agency",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-18T19:42:00+00:00",
+   "via": null,
+   "feed": "jta",
+   "categoria": "Imprensa especializada",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMUNEalhYZUdVZFo1a2Q0RlkwOHotU2E2ZGloa093ZjRRWmJfeHRaUlgyNkdmVzRxbGU0eHhEaTNHWU9wTTV4NzQtR25LTFpGRGt2aFlZQ3Fjbi1rbG5tYldCRmYxQ1VUNGRFZXpkS2FHLW1kd1ljblZkWVUwTmo2aUhzMTVpeFU?oc=5",
+   "fonte": "WSJ",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-18T19:42:00+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-en",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
   {
    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPZ2hsV2Z1bVhDT21iYjZfQlVyX3VwZmNIcUw3VV9rZHQzOGd5TG1rNTVjMTRqMlFnYlZ1d0VKVTc1TzJqbWUyMEItdW5YTlE0b2RRclg2TzdFUmxad2hmWXpFYW1mX19ycThyOTNOT2JkWTRQV0FuRlBMT0N3aVFMYmdoelhBckpySGdwQW85YTFKZFpCam1QbkVrNWVGTW1lQWdUdzFiZjhHcVRwTW5xTGhwZUoxeUlQWGpvdmpBbFIybXFoM2dZSDBrVVREZDhvdFJNOEtSRElfR09qOTllcGtzVFc?oc=5",
    "fonte": "Los Angeles Times",
@@ -53,6 +125,16 @@
    "tema": "Notícia sobre antissemitismo e temas correlatos"
   },
   {
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQY1c1TGhEc19YSE9vN0FoNEprWnF6SmkzMWkwbzhJRmRzSTYtMjl2ZEYwRmdfS2FLdjkyRGdDdlpzbTlCdnlIMDVMVHNtUFRaSkVuNGlKZVdZdG1IZGpFTE5URzY3d2FSRHgxeHYtd0VNR0JDQjRGMHdJbGQ1YzhLVnJxRTdqbmtDQWRLZlkwbHB1eTg?oc=5",
+   "fonte": "UNESCO",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-18T14:33:40+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-en",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
    "link": "https://combatantisemitism.org/government-and-policy/antisemitism-has-no-place-in-missouri-governor-mike-kehoe-holds-ceremonial-signing-for-bill-combating-jew-hatred-in-states-public-schools/",
    "fonte": "Combat Antisemitism Movement",
    "escopo": "mundo",
@@ -60,6 +142,16 @@
    "via": null,
    "feed": "cam",
    "categoria": "Observatórios e entidades",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOa1plS3RqdXU0ZGdPeVRCcWhZZzdlX0R0d1RxYkNRTkV0TXBqQ1JuU0d1cl90VWpnUlBTbGhKdUxhRFltY0FZYVNvSERFd1dNSE56Y1pVN3pqaUo1ekc4RVBhRmw4WG5hNUFHTGlXNWFrV2VzYmZiRC1ha0ExQ05XTTlZalF1SUxTYzlmNEdjM1Jfb3hPMGVFZGhjNlhyaGtlQWpoSmpNaWRYTTEtNFpqTGI0SHh0MFVRc0xVeXZ0SWtyM25xWXpfTFRWUG9LZzRpbFpsMG9BR21NdklkUmNCR01SUHdyZw?oc=5",
+   "fonte": "Courrier international",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-18T14:15:28+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-fr",
+   "categoria": "Radar por palavras-chave",
    "tema": "Notícia sobre antissemitismo e temas correlatos"
   },
   {
@@ -119,6 +211,16 @@
    "publicado_em": "2026-12-18T07:31:00+00:00",
    "via": "Google Notícias",
    "feed": "radar-en",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPNGpJN2hpLXFhNE1nMktZZ19VY1NLbEZRNEdMOUpYMGpVRVhoeEwyWjUxcUdmcFZsNVphUW96cy11VW53TFc0ODZROTVJRTZjNklvbXM1WE9PYmVISG01VTE4VkczZVpXazJ0QU0tMk15N2pJZEVCaThzTVJmZTE3dzEyNVVwOXNpcjNSNHh5V2xOTHMwNjdvSVlOS0JTYXVqRnB4U1cyX2ZKNEpSeTVLRU1BbEhJU29fSy16c3Q4OUJOdlUyNGVLcmNmYXZmS1UxeGUwdE5FVmUtZ19yS0VuVVFWOGc?oc=5",
+   "fonte": "Facebook",
+   "escopo": "br",
+   "publicado_em": "2026-12-18T06:58:14+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-br",
    "categoria": "Radar por palavras-chave",
    "tema": "Notícia sobre antissemitismo e temas correlatos"
   },
@@ -289,6 +391,16 @@
    "publicado_em": "2026-12-17T18:42:06+00:00",
    "via": "Google Notícias",
    "feed": "radar-es",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNM0t4ZzlycnM3cmdSYXRoZXhzZ09Xc1lrZEJVb1cwRDFfR2pGSEwwamlxMDRLdE5mVS1uNzQwM2ViTGlwTXB2S3lkblBaTTFiaWp5U2dpWlFJNllNTWRtQmdONlZsWGpXMHg4WndHUTh2bUNoVmhJVjZiV2FYREJTZU9KZll3X3dDZUJlOUtLUWhOV2ctTm85YkZ1NXNSMExxY1JIQ2VtQUVjR1A5MHc?oc=5",
+   "fonte": "Revista Raça Brasil",
+   "escopo": "br",
+   "publicado_em": "2026-12-17T18:00:00+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-br-racismo",
    "categoria": "Radar por palavras-chave",
    "tema": "Notícia sobre antissemitismo e temas correlatos"
   },

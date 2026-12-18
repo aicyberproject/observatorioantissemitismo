@@ -1,6 +1,6 @@
 {
  "esquema": "indice-historico/1",
- "atualizado_em": "2026-12-18T18:43:54+00:00",
+ "atualizado_em": "2026-12-18T23:30:00+00:00",
  "aviso": "Contagem de manchetes agregadas por dia, nao de incidentes. Mede cobertura de imprensa e alcance das fontes monitoradas, nao incidencia do fenomeno.",
  "primeiro_dia": "2026-09-03",
  "ultimo_dia": "2026-12-18",
@@ -945,10 +945,10 @@
   {
    "dia": "2026-12-18",
    "semana_iso": "2026-S51",
-   "total": 83,
-   "no_brasil": 18,
-   "no_mundo": 65,
-   "fontes_com_falha": 2,
+   "total": 94,
+   "no_brasil": 20,
+   "no_mundo": 74,
+   "fontes_com_falha": 4,
    "arquivo": "2026-12-18.json"
   }
  ],
@@ -1091,9 +1091,9 @@
   {
    "semana_iso": "2026-S51",
    "dias": 5,
-   "total": 445,
-   "no_brasil": 93,
-   "no_mundo": 352,
+   "total": 456,
+   "no_brasil": 95,
+   "no_mundo": 361,
    "primeiro_dia": "2026-12-14",
    "ultimo_dia": "2026-12-18"
   }
