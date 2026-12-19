@@ -2,16 +2,76 @@
  "esquema": "instantaneo-diario/1",
  "dia": "2026-12-19",
  "semana_iso": "2026-S51",
- "atualizado_em": "2026-12-19T11:48:25+00:00",
+ "atualizado_em": "2026-12-19T16:52:36+00:00",
  "fontes_consultadas": 21,
  "fontes_com_falha": [
   "The Times of Israel: HTTPError",
   "Supremo Tribunal Federal: HTTPError"
  ],
- "total": 76,
- "no_brasil": 17,
- "no_mundo": 59,
+ "total": 88,
+ "no_brasil": 18,
+ "no_mundo": 70,
  "itens": [
+  {
+   "link": "https://www.jpost.com/diaspora/antisemitism/article-918693",
+   "fonte": "The Jerusalem Post — Diaspora",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-19T16:24:36+00:00",
+   "via": null,
+   "feed": "jpost",
+   "categoria": "Imprensa especializada",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE52NFRmYzBPYlUyQXJwcXNTT1pIQVpldVNpMjVNdFpobHcyUjM1UjFLUWZpOTViR1ZyaWdKM0NEbWhtWmhqMXFVUEpBV0M5amRBV3ZhV0ZHZkZqRFhHTXVnSEF3bFFMeWVHV2c?oc=5",
+   "fonte": "The Jerusalem Post",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-19T16:24:36+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-en-leis",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZGQycnp6TnBrQ0xyZ2JMS0lZa0IwMy1LZ3JveVYwM0JyX0ljN1Z6QmZfZUt2T01sUkxabDZOSzRPV2duaV9ITjVaLTN5Qkc5WTV3X2t6dlBJMUJ3RFpkOE54YVBoVUhyNXBSM1ZOUXFXdVlnY0d4ZU5lZWpyUGZHWWNpQk14TlZhTFZoeFExNXhvcGtNQkx5N0w4S3AwNFByTjU5ckxXcUQ3TElib2NkNWtNZ2Q?oc=5",
+   "fonte": "AZPM",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-19T16:00:00+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-en",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://forward.com/opinion/869427/ginette-kolinka-memorial-paris-holocaust-survivor-macron-lepen/",
+   "fonte": "The Forward",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-19T14:00:08+00:00",
+   "via": null,
+   "feed": "fwd",
+   "categoria": "Imprensa especializada",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://forward.com/culture/869523/a-christmas-carol-oy-hanukkah-merry-kwanzaa-czech-marionettes-madeleine-albright/",
+   "fonte": "The Forward",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-19T13:30:12+00:00",
+   "via": null,
+   "feed": "fwd",
+   "categoria": "Imprensa especializada",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNY1BncWpWWGdQNHVIbW5iQ3gtOTRxZ25nUDVNekxiUW4zNGJ2eVplcGRDbHJFZ2gwbTBqSkxZeE5MMUdRVUpXelJIMklMSlVoZlVsX05uQkxKVkxXblc1V3Q5Qm1aU3pyZ1hMSGY4cGQ0WWptMGNfV0dOLW9KbG84X2FiT2NDeU1HVTY3RWxWaUpxSjFLemx0ZVVUOEctOU1NMG55UDgtanVuTTZhVkhWYm51Z29ZZG5lZTFXNWYtZEhuYUZqcHpBUzkxTWpSb0E3amltaGg4MklvbUZlYmFJRDZYdGptSEdwV2RHWUQ2ZUdnZG9rai1wdHpYdDNfRTB6ZkE?oc=5",
+   "fonte": "Le Populaire du Centre",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-19T10:12:11+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-fr",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
   {
    "link": "https://www.jpost.com/diaspora/article-918675",
    "fonte": "The Jerusalem Post — Diaspora",
@@ -133,6 +193,16 @@
    "tema": "Notícia sobre antissemitismo e temas correlatos"
   },
   {
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNYndMWlFTd3NyOTJtb255Y3dRSms4ZnJHRDZMd2VRTjk4SUhsN2FZUkhRTWhmODVsVGotWG50X1hqWXJ0MVdwbnMtb0F5cGlGTE9fNU55Zk0tSng2Qkd3NmdIZkhtS3FaT1NRRjVJZjFiVWVGVXd5RW9fOVVqbndMa2M0ekd5TmVQeHJHNVlzYnRlYkxnUGJ2QWRGeHEwLU0tY0t5RnVxNFp1bGlUWk4wUkJvZHdyOXpNMUVjWHJkaUxlckNjd0N4TXdBSGt4LWhhOEpzSFU2QQ?oc=5",
+   "fonte": "franceinfo",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-18T17:11:40+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-fr",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQY1c1TGhEc19YSE9vN0FoNEprWnF6SmkzMWkwbzhJRmRzSTYtMjl2ZEYwRmdfS2FLdjkyRGdDdlpzbTlCdnlIMDVMVHNtUFRaSkVuNGlKZVdZdG1IZGpFTE5URzY3d2FSRHgxeHYtd0VNR0JDQjRGMHdJbGQ1YzhLVnJxRTdqbmtDQWRLZlkwbHB1eTg?oc=5",
    "fonte": "UNESCO",
    "escopo": "mundo",
@@ -233,6 +303,16 @@
    "tema": "Notícia sobre antissemitismo e temas correlatos"
   },
   {
+   "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOd0Vtd1g5b0pqQ3Jla0w0cGE0RzlUZHZwbm5EeFdPNG1jQnpGRVJRODAzYU1LaUZXdTBNam1nVmxDVUxOZ0NEclkyQXp4a25Od05TNzc3ODh3Q0d0TTVvbTZWYnZOUEVaY2c5QWJFelJEQjBKX0ttZzFNQTVzdm5mOXBDMmYyeXFHNXowOU5SbjZyWmRnSXN3alpSOEExR1ozOEk0MzBjLXAwa0Y4ZFFfMmRXQ29lY1pZUWhsVUhHMGNsb0pOQUZkUV90NlNMemY1YnpicHl3VG4wOU5vWXhENEwweVUzZmdwNXJYZThreXJXV3dDNXprNmx2bVF0RWdyT3ZPY0dmenllZzhwZXdmZnJB?oc=5",
+   "fonte": "Itón Gadol",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-18T05:39:00+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-es",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
    "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQWUJtZ3U5STZDalYxZzhMLWtCVFBTYW9XWm1wSDdFY2U5dnFWdzVnVXoweXE4WEpCa3FBbVp2ZFlCekt2NVZMdUVtSTdLSF9MSzVvZUU0ZVdfTHZkSHV5cUI2VnVyZWxhSm1TZUhPV2JMaVlHMlRoLVBVU1dhWWRaUDE4MzhZVm9Fd0hGeTlfZ0dtdmtOQ0hpVDV6TDRqaTYyREtTMTNPSVJ1dnNMVGxwOW1BRUVNLXkyVThYRzJzelZ2clE2dVBQeXcyeFQ3eUxlWDFrU3VSU3pIeXN3WEFnZ3I0b1FCcnBmNU9zX0VodzRWdmxVZmZNR0Y2SjR1OUpfb2lEOGlrSm1mclpUd3YzekRxMU5JcnPSAbICQVVfeXFMTm5LamNTWjlGakhENnVFWnFYQXhGVktvMDB1WFA4bWlXVWlJQ3hreE94cjl6U3gxN003dGM0YUFac19GOFZuNGVpNGxUeTVkU3BWbUc5OU9aQ2Z5eVl2Mm9wVzg3UF9RclVmR0tJb0JHWHVOSmVsdE1ZUy16cFhaZ2dxZHdTb0dCMEVwRUhPVnVKeklvRm1ESzFIUnJCZHViWk5qWVI2SzBOVGFzNWVLNy03NnJmWF9NTWdyclBXOVJSUkhpZnYwM0pVVVdPQU1HZ0xrUnJ5T0RTUnNQUFVyMGVrVTdSbGhDbTRpRGhZR2FJNlV4LUdPeDJ4ZVU0VnhiMmRPb1djaXJKamRFS194d1FnT0NvWlJ2ZHhMMnpzUXJlRTNlRDNsVVpZeTM4VnZXODB3?oc=5",
    "fonte": "Infobae",
    "escopo": "mundo",
@@ -303,6 +383,16 @@
    "tema": "Notícia sobre antissemitismo e temas correlatos"
   },
   {
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQOXVYT1d2YkFNalk5Q0l6by1GQlpGbEd0Q3NDU0VqdnViWXJWalN3U0szUEc5bS00S0VYekFwYnNzVVhaUTE4RWx3ejZ2RUxSdHhidnB5SnpWMDhtUW9mS01pQ3J1VGlLaVFHdndNdEplQUp3QUZSUFoyWFROT0JyTk1jUzhkeGtXSnZ6ZzJXWVRtTWxiUU1xYXRuZUhFS3paY1RsQVVwNHVRRXMtWWRmNWppdTFuRzJBcUxYbEhmSF9KX3dZNHFPTEdqVDhVZU9YVUdTNGVMb1Vacm9JUUZvY0dvYw?oc=5",
+   "fonte": "Parlamentario",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-17T19:27:29+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-es",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
    "link": "https://www.jta.org/2026/12/17/united-states/meet-dani-issacsohn-the-jewish-lawmaker-who-shattered-ohios-gop-supermajority",
    "fonte": "Jewish Telegraphic Agency",
    "escopo": "mundo",
@@ -320,6 +410,16 @@
    "via": null,
    "feed": "jta",
    "categoria": "Imprensa especializada",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOcjFsRVdua1pxQVl3ZzdkRzdVRDlSeU5iT05XbnMtMGhYa1NxWlFaR0JvRUtsM2NHQjVIRjVQdVZ6N0ZoanhzLXhmeVZGbDdYQ1VZOWpqVlZvM0pRMTU1MDU0ckpJcmRnd3dHTV9VTmtzcHNtNkp4WkM3UUdLV2pyRDA4bHN0YjhfVFZBSHVkMm1hNGsxalAzYlVTcUItVk9kamEwaldSY2Y2dVpkN0VvR1RBR2ZQcGFDTEhHZnEtbVM1cDA4YmFaYUpzRXZHN2tFYzM3NXFCQzd4OFctUGM3SlQyb2d3b0tSQng1OExUQVB0ZDkxbzZ6YzlhU0FfVDJ6akhZSVc0dmI5ajJuX1E5Xy0tYUPSAaMCQVVfeXFMTndBY1c5S1puZC1kZ1VNR1lUeG9ORjEwVm9tZjhyZ21wUnNSZ3lPWTY1MF9hRktMTVBmM0VJZGxLVGJ4Q2VKVjZDa0RneTBRNXRFWGk3ak5VME5ZOE5HcFFiMlV0bUowYXB5RGgyRHF3N1Zod3ZiQzBJbFFONm1zS3NOVzRNay13ZTJuQTZrUGFiOVhtREdiWWJXbjB5TnY5N1gyM1hzNDFnVG9UWWJ2ekJuZG9oa05SUmdodjk1bGVJQ052OEZxS2NrSVdCeFp1T19OUUxSMmh3Y0pidUVKNWtVVFgyZ2hnRlB5eFR2aDFlUjdWTkl0QnFad3JSUGRraS15VFotX3luam10dGlJRGQ3SFozT2ptbEdyN2hVYm04UWhn?oc=5",
+   "fonte": "Agencia Noticias Argentinas",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-17T18:42:06+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-es",
+   "categoria": "Radar por palavras-chave",
    "tema": "Notícia sobre antissemitismo e temas correlatos"
   },
   {
@@ -553,6 +653,16 @@
    "tema": "Notícia sobre antissemitismo e temas correlatos"
   },
   {
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPak0xVEV0Vmx3SDdGSkdrZzNDOFljaHhmdTNTanJKck5vb2luOElLbjVRTTYxRFZkNHhBZkU3MTdNZUI0X1ZSblE4eXRqSTRTSFlmNUJLOTRNajJuMHByMWVHNEw1QjVPeFBmeE5XSUNDamlGWkZJUUZHejAtUHVjYXhKcnZMZ2w3cVBmSklsUkxFTWViWUhTbFp0VjdzNUVuUnJ0enF0aEhVczlQLU54MDJLRkpjTDFJM1BFRzVHT0xmMTdVZDgzX3c1d0tDZWxKSU10NTNwVGlPSWtMRUZvNnJudGk?oc=5",
+   "fonte": "Prensa Obrera",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-15T19:03:32+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-es",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMTUtNXNaN0w2TFJUTENtYnRfRDJCbHVfNzRwa3BzdDJlc0lCQjJFcnI0RlM0ODc0azQ3NFpqdW5hX3FUVjJxQ184ckV1Tk10Qk5MY0htOTdpZV9naTRHXzFPWGw1VV9HT25EUWZRMXByaVAtd3d4WWNQTEM2WU9Sb045UVpsSFoxR1hYTmRFYmRfeDM3VVk3bDdVTXJnN29pMkE?oc=5",
    "fonte": "Mediapart",
    "escopo": "mundo",
@@ -619,6 +729,16 @@
    "publicado_em": "2026-12-11T16:08:29+00:00",
    "via": "Google Notícias",
    "feed": "radar-br",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQYUZUMF9ZcEljNTdiOGVzRmhwS2VpbzRydl9ub2x2VmRFUjlBaHNZZ2ZBRHRoRVN4bUNqVHcwUXZfTC1nU3FCNkdjeTNIVUZNd0J2ZkQ4WmFxb0NZNlBqVkR2QWlSb0FGMmE3blpjT0VwdF94dFRlNFJSS3Z6TjhQZnZVOTBmbXBtaHBvTmhYUTJveEx6ZDViczdPVnA0UTRsMUQ0ZFBzX25wcXZ5TlVXandNV1JXdzNvcTJYd1Q3UzVIRFJXRlVmdzlOYmRvalNMRUJ1b0IyQjlGdktnZ3lWbGNyQQ?oc=5",
+   "fonte": "Mangue Jornalismo",
+   "escopo": "br",
+   "publicado_em": "2026-12-11T15:05:54+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-br-racismo",
    "categoria": "Radar por palavras-chave",
    "tema": "Notícia sobre antissemitismo e temas correlatos"
   },
