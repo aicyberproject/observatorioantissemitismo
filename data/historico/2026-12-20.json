@@ -2,16 +2,106 @@
  "esquema": "instantaneo-diario/1",
  "dia": "2026-12-20",
  "semana_iso": "2026-S51",
- "atualizado_em": "2026-12-20T07:51:31+00:00",
+ "atualizado_em": "2026-12-20T14:17:09+00:00",
  "fontes_consultadas": 21,
  "fontes_com_falha": [
   "The Times of Israel: HTTPError",
   "Supremo Tribunal Federal: HTTPError"
  ],
- "total": 82,
- "no_brasil": 19,
- "no_mundo": 63,
+ "total": 93,
+ "no_brasil": 21,
+ "no_mundo": 72,
  "itens": [
+  {
+   "link": "https://www.jpost.com/diaspora/antisemitism/article-918771",
+   "fonte": "The Jerusalem Post — Diaspora",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-20T13:21:38+00:00",
+   "via": null,
+   "feed": "jpost",
+   "categoria": "Imprensa especializada",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPQWlVSlA0ODhMSmQtT3VPUHVUNFNRc2dMc09aQURvOGttY3pUVjc4U3BRSV93VUNaVFdGMGpBQnp4Y0p1cVg3eUxCLTBtOGtXYVhNdGhac3piWDNZNUxFZFhFWFJNS3RoV1BQMVI2RWNTXzVvWFlKTzA2VVp3My1LVGxWZ09oVW1DT1lxcXlWZlJTWXhNZU15WnBiWWRWOUVEcGl6eWlPZzZoSnFEZHhYR1FsY0hsOEMxSXVBQjU1LUxoU095QmlBTDlFemF6c21WWXllaVRvamtlT0dJRDBJbGZxYw?oc=5",
+   "fonte": "Le HuffPost",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-20T12:37:03+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-fr",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://www.jpost.com/diaspora/antisemitism/article-918766",
+   "fonte": "The Jerusalem Post — Diaspora",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-20T12:11:56+00:00",
+   "via": null,
+   "feed": "jpost",
+   "categoria": "Imprensa especializada",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1CUHVkaEg2b0gyeUVZckZFSUFWX3NodEZ2Ym1WSTZtQUxtenBtQVUxMHJsTkU4UjYydGdBUmJBVndSTWRwNVB3RkwwSF9zZlZyblFrUUlVTzE?oc=5",
+   "fonte": "The Jerusalem Post",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-20T12:04:35+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-en",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://www.jpost.com/diaspora/article-918764",
+   "fonte": "The Jerusalem Post — Diaspora",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-20T12:01:03+00:00",
+   "via": null,
+   "feed": "jpost",
+   "categoria": "Imprensa especializada",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://www.jpost.com/diaspora/antisemitism/article-918763",
+   "fonte": "The Jerusalem Post — Diaspora",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-20T11:58:28+00:00",
+   "via": null,
+   "feed": "jpost",
+   "categoria": "Imprensa especializada",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://www.jta.org/2026/12/20/ideas/jewish-scholar-dov-waxman-wants-to-have-a-different-conversation-about-antisemitism",
+   "fonte": "Jewish Telegraphic Agency",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-20T11:45:00+00:00",
+   "via": null,
+   "feed": "jta",
+   "categoria": "Imprensa especializada",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://www.jpost.com/diaspora/antisemitism/article-918752",
+   "fonte": "The Jerusalem Post — Diaspora",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-20T10:10:34+00:00",
+   "via": null,
+   "feed": "jpost",
+   "categoria": "Imprensa especializada",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdGlKMk54bXVCYXJjQUF6bFdyckhXYVIxdWRBMnY1a01uZER2NEpSeDJsMW9DX3QxUnNwdWthTTNrWV9aa3R1VjI5MDZMMFJlS2FrWTN0R2RnY2tFODIwMERuUW1sQ3RNRkZYMUY0cGpnM2xXVDNCTjJEWVk1OGlCZG42WkZfLTEwMnQ4MmNJa24wMWprb0Q2bGlnUE0xcVd6ZFJicUE4WdIBwgFBVV95cUxOaHBiWjdIdnU5OS1rVWNld055ZFJTbTB0bjFJQ2tXdlNTcG9keFd1aUMyM0FocDNfaG9xVnVOOU5YUWtGc1NOdTd5ajMzRUIxMG5mTHJ2R2NtMWpqcjJYT01DeW1ySm50YnlnVXVreVZUX3NKbnVwT3U0QXBJZTB5VlZXX3pibWZoNnlXRUtSQjkyMFphdERLTEFfQUZ5S2gzeWk3ZHFuQmhjNVVaX01ualhlXy1KU081R1BrczhQcTBhUQ?oc=5",
+   "fonte": "Infobae",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-20T08:52:00+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-es",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
   {
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE15Y1VnWDdiZkdkX3VKc3FFUzJRTVFYZmFYOHdJQW9WZUFqOVFQYW1xa2E2eVNWRnBJV2xtQ0pHR2pxckJsUkJtUVFLM2NrNldSSnJDSHN5UlFMYlJGbHlfVXlaYXRnU3R5YkE?oc=5",
    "fonte": "El Cohete a la Luna",
@@ -829,6 +919,26 @@
    "publicado_em": "2026-09-18T07:00:00+00:00",
    "via": "Google Notícias",
    "feed": "radar-br-justica",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQcW5QVjRDamE5YnNfTXYycTBhQUFJeHBiQ3FTekxpYnRXNXFWWGhQZEE2bDdSVEpMME40ZThJSm9sNlF2eVZZY0lQQThlTlZzZ1Nub0hvZmlXOEZvMWpua0MxenBueE1hVnU0eEREdUxGNmlJRVk3cFFGWHM1VDFob0taYms1Z3p5ZW50dzlSdUtvQTJvQ00wWE52RkU3OFU4UFlmeG9TQXZNakRWc3VmdVVjMkg5Rmoxb2dmMjVOVW0zSGFiUzhjLVFTbkc4MWVnSk1zbEYtQV9HYXRwenZDLXB2RzE?oc=5",
+   "fonte": "www.gov.br",
+   "escopo": "br",
+   "publicado_em": "2026-07-02T07:00:00+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-br-racismo",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPQ1VPLVJremxsMERrRDZDLVMyeHVyaXVPVUtleEEwbEZtMjdSTF9nS3lXak8xUlk2Z0JGeUlSWmxYT1QtSWtYek1kSngzUWd3eFFpZ1N1M1plaDF1emRHNE00TkUxV05zS20xOWJRMzlRc3I0LTZpc0tlc2dnaGxMMkI0Zkk3eWQ1TFFwYzk3cDV5NFowSF93UXQxN1JKcGhlSzYzWHNlNWkxNGFxU0N2elcwbDJmQmFSSl90ek9qaHlJM1df?oc=5",
+   "fonte": "Portal da Câmara dos Deputados",
+   "escopo": "br",
+   "publicado_em": "2026-06-12T07:00:00+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-br-racismo",
    "categoria": "Radar por palavras-chave",
    "tema": "Notícia sobre antissemitismo e temas correlatos"
   }
