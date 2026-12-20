@@ -2,16 +2,46 @@
  "esquema": "instantaneo-diario/1",
  "dia": "2026-12-20",
  "semana_iso": "2026-S51",
- "atualizado_em": "2026-12-20T19:53:56+00:00",
+ "atualizado_em": "2026-12-20T23:18:29+00:00",
  "fontes_consultadas": 21,
  "fontes_com_falha": [
   "The Times of Israel: HTTPError",
   "Supremo Tribunal Federal: HTTPError"
  ],
- "total": 97,
- "no_brasil": 22,
- "no_mundo": 75,
+ "total": 100,
+ "no_brasil": 23,
+ "no_mundo": 77,
  "itens": [
+  {
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNXN4aHVxODFtUjdDenVwM1dPOUk5YkpPNEp2MFpYVVMxQmNrT1pwY21WdEVmb0hRYy1hU1RTajNPb3k3QVBiQ3N5WWhoc2VpeERwbk1senk4Ym1kS1VXYnVtNHNETW1Fb2IxN2NoWjU3RXRmRldjdE8wN3M5Uy05QmFYaEJXVFlxSUg1ZFpOYw?oc=5",
+   "fonte": "The Times of Israel",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-20T20:50:00+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-en",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://www.algemeiner.com/2026/12/20/over-130-jewish-and-arab-municipal-leaders-across-israel-unite-against-racist-violence/",
+   "fonte": "The Algemeiner",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-20T20:39:51+00:00",
+   "via": null,
+   "feed": "alge",
+   "categoria": "Imprensa especializada",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUGN4T2hnd1RjaDc5allHYVlydHk1OVRhRFJOVGNhSmo5WW5PczlMd3RLbzlsREdpQ1JHaEVyTGdLQzk2Q28taWRYdWVRbEl0RkdaeTVLYjRNc20xb1pqMlZUMC02NU56TVNsdlc0bXhUOWg3bEZJZElzUnFSeUNWZnVfSXF4NTZHOVVzeFZMUmhfejFa?oc=5",
+   "fonte": "Diário do Centro do Mundo",
+   "escopo": "br",
+   "publicado_em": "2026-12-20T18:43:00+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-br",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
   {
    "link": "https://www.jpost.com/diaspora/antisemitism/article-918798",
    "fonte": "The Jerusalem Post — Diaspora",
