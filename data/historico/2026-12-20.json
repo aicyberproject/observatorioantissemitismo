@@ -2,16 +2,56 @@
  "esquema": "instantaneo-diario/1",
  "dia": "2026-12-20",
  "semana_iso": "2026-S51",
- "atualizado_em": "2026-12-20T14:17:09+00:00",
+ "atualizado_em": "2026-12-20T19:53:56+00:00",
  "fontes_consultadas": 21,
  "fontes_com_falha": [
   "The Times of Israel: HTTPError",
   "Supremo Tribunal Federal: HTTPError"
  ],
- "total": 93,
- "no_brasil": 21,
- "no_mundo": 72,
+ "total": 97,
+ "no_brasil": 22,
+ "no_mundo": 75,
  "itens": [
+  {
+   "link": "https://www.jpost.com/diaspora/antisemitism/article-918798",
+   "fonte": "The Jerusalem Post — Diaspora",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-20T15:54:30+00:00",
+   "via": null,
+   "feed": "jpost",
+   "categoria": "Imprensa especializada",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://www.jpost.com/diaspora/antisemitism/article-918795",
+   "fonte": "The Jerusalem Post — Diaspora",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-20T15:35:21+00:00",
+   "via": null,
+   "feed": "jpost",
+   "categoria": "Imprensa especializada",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://www.jpost.com/diaspora/antisemitism/article-918793",
+   "fonte": "The Jerusalem Post — Diaspora",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-20T15:19:49+00:00",
+   "via": null,
+   "feed": "jpost",
+   "categoria": "Imprensa especializada",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOWFNJWnpvbVJTa2ttMlhuZWRfaDJtMGRRYmlBaUJmMnlxc3NPZ2FJbzlUZFU1OW5jeXB5NUpYMF9sSEVjOGFMZ05SNXZCR2VGN3FwaFphU2QxMS1hR2lvX281RHBXaWlNYk9WNXZ0X0RsOXpIZkg5WVRwdjVtTDBPMm9jbGtwQWp4VUJxbFRvX0N6RzZ6SDdoU1E4M1Yzc3lRc2tzZm9oWlNwcEEyX0Z6Q1hrLWRBZldJTmUtTzhnLU1JRlZUMnVnX202TDVWQzNCUzNEMlJMVQ?oc=5",
+   "fonte": "Folha de S.Paulo",
+   "escopo": "br",
+   "publicado_em": "2026-12-20T15:00:00+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-br",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
   {
    "link": "https://www.jpost.com/diaspora/antisemitism/article-918771",
    "fonte": "The Jerusalem Post — Diaspora",
