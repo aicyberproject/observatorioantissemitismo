@@ -1,0 +1,756 @@
+{
+ "esquema": "instantaneo-diario/1",
+ "dia": "2026-12-21",
+ "semana_iso": "2026-S52",
+ "atualizado_em": "2026-12-21T05:06:23+00:00",
+ "fontes_consultadas": 21,
+ "fontes_com_falha": [
+  "The Times of Israel: HTTPError",
+  "Supremo Tribunal Federal: HTTPError"
+ ],
+ "total": 74,
+ "no_brasil": 17,
+ "no_mundo": 57,
+ "itens": [
+  {
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbGVSMUVnSlZfaTFoZk9kOFJkQXAwa2tOU0tDN1MydWN5SkpQdjNNZndOVGpYM3NkZlJtU1VteGM5STlXMEcwS1V6RC1fTzhncGdpN0tqWHJycVh4RXZqQnZ3MHF4emo4MHBUS1lveGMxUEZyUC1fUkxsUFNWSGpIRmJCQVBlaUIzX1JVM0E5aGZFVEJ4LUN6S2g0MEFDNmxwcVhTRWs4NGs?oc=5",
+   "fonte": "Council of Bishops",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-21T05:00:35+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-en",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNdTR1d2J5LW9DWF9VMmRWYTc0b2pqdTVvSTcwdHNyUEVYYkYxbDY4UlozUElGQlcycC1SRHBITk5IZWVYQkRySFFpNjBIWHdqcVBQeHBQem1DcDhzbGFjUFRLN1FBa0xqRmxnbF8tY0lDY3dKSmpCNEs3RkZvbW1OZDdQVnZISndiYzRuYUIxQXJaM3ZQMGN2R0FidzZ3V1pkYTcyamlaS1lvWUxERkxoWXpYbkdJNldhaE1ydXlmQnJKS3NnVWRuam1PbUpXVl94dE9ldzItR2hoYUgzTGlCQnBOVVRpekJNSmRR?oc=5",
+   "fonte": "Combat Antisemitism Movement",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-21T02:24:33+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-en",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://combatantisemitism.org/press-release/six-mayors-join-cams-national-effort-to-combat-antisemitism-as-municipal-advisory-board-elects-new-leadership/",
+   "fonte": "Combat Antisemitism Movement",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-21T02:11:02+00:00",
+   "via": null,
+   "feed": "cam",
+   "categoria": "Observatórios e entidades",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOeXR3WkVGYkhMQV9XSGFiVFJDb3NqTWtOWWd1MWxkWWg2LTBDYWhfSUdhS3F1OEE1eTdYeEFhVjNVdGRhblVfSDczUkhBUGg4amdoVG91cjJmMzd1a21aeGNnY1lhSXpod0xnRlo2bmJaalhxZWNsdm9DUzd6dWVXUFl1eHJDeHBPMmdWek1Bbm9tbFRZV25oN2thcFN6U0hRVU44X1kzNTJFWUNHc3dNbDhlQVZWSWpuZ29DNWp0QjVTNHZOVWdMYTNJNHBlR21kRklZbTk2V0k5NW9EZ2hxdF83NWppeW81U2NMc3R3ZllSQk3SAY4CQVVfeXFMUElvbm15YWRtRldHbWVQQ3NuZWFzRlVMcV9mR09yMkdYUG93c0VHZDc4ZWJ0VWQwc1oyamItUk5XU0VOeTh6eGhwRnR2YkZsMWt1QmZLaFJ1ejRfTlRlX3IwazhKLU52S3hibWxrZjJ0c1dKUFVwUm9pUlBZMmxjV29lQ01Ya2hCV2JjYmZpMXNTNWpCLXNYdTZ0b3lLR194cXJxMkcwdmp4R2hLQTBwWXJhRHNtclk4cDF5NDlKNXhoaFQ2OU4tbXB0X0hpR09xeF9BX200TmhBajU5X0FyM3VtRW8zeWhZdEVVWXNlT25xSHBVT3NKUzV6bzdnSUR3LVhLN05EUTVPRjdsdGVn?oc=5",
+   "fonte": "Infobae",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-21T01:15:00+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-es",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTkw5QXVEZWxyOU9IWS1yeVp6MkNXWnZQUlNqcjBxR2p2ZWdRQnlIX3JNQ2VDNjljX1lKbHJEZkVTZ0JTVC1PbkxfY3Q5dUh1QzA5SXFVbk5ZY1QzTjNwc3dORUZOeUk4X3BMSjJPdXd6S2lmNkFfbTZqZlpNTHhaZUVMd3BuTWJnd0d6VzV6VFhXSEdhN3NVRjNNR1l6VmM?oc=5",
+   "fonte": "Secretaria da Educação do Estado de SP",
+   "escopo": "br",
+   "publicado_em": "2026-12-20T23:24:32+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-br",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://www.algemeiner.com/2026/12/20/over-130-jewish-and-arab-municipal-leaders-across-israel-unite-against-racist-violence/",
+   "fonte": "The Algemeiner",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-20T20:39:51+00:00",
+   "via": null,
+   "feed": "alge",
+   "categoria": "Imprensa especializada",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUGN4T2hnd1RjaDc5allHYVlydHk1OVRhRFJOVGNhSmo5WW5PczlMd3RLbzlsREdpQ1JHaEVyTGdLQzk2Q28taWRYdWVRbEl0RkdaeTVLYjRNc20xb1pqMlZUMC02NU56TVNsdlc0bXhUOWg3bEZJZElzUnFSeUNWZnVfSXF4NTZHOVVzeFZMUmhfejFa?oc=5",
+   "fonte": "Diário do Centro do Mundo",
+   "escopo": "br",
+   "publicado_em": "2026-12-20T18:43:00+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-br",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://www.jpost.com/diaspora/antisemitism/article-918798",
+   "fonte": "The Jerusalem Post — Diaspora",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-20T15:54:30+00:00",
+   "via": null,
+   "feed": "jpost",
+   "categoria": "Imprensa especializada",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://www.jpost.com/diaspora/antisemitism/article-918795",
+   "fonte": "The Jerusalem Post — Diaspora",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-20T15:35:21+00:00",
+   "via": null,
+   "feed": "jpost",
+   "categoria": "Imprensa especializada",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://www.jpost.com/diaspora/antisemitism/article-918793",
+   "fonte": "The Jerusalem Post — Diaspora",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-20T15:19:49+00:00",
+   "via": null,
+   "feed": "jpost",
+   "categoria": "Imprensa especializada",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOWFNJWnpvbVJTa2ttMlhuZWRfaDJtMGRRYmlBaUJmMnlxc3NPZ2FJbzlUZFU1OW5jeXB5NUpYMF9sSEVjOGFMZ05SNXZCR2VGN3FwaFphU2QxMS1hR2lvX281RHBXaWlNYk9WNXZ0X0RsOXpIZkg5WVRwdjVtTDBPMm9jbGtwQWp4VUJxbFRvX0N6RzZ6SDdoU1E4M1Yzc3lRc2tzZm9oWlNwcEEyX0Z6Q1hrLWRBZldJTmUtTzhnLU1JRlZUMnVnX202TDVWQzNCUzNEMlJMVQ?oc=5",
+   "fonte": "Folha de S.Paulo",
+   "escopo": "br",
+   "publicado_em": "2026-12-20T15:00:00+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-br",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://www.jpost.com/diaspora/antisemitism/article-918771",
+   "fonte": "The Jerusalem Post — Diaspora",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-20T13:21:38+00:00",
+   "via": null,
+   "feed": "jpost",
+   "categoria": "Imprensa especializada",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPQWlVSlA0ODhMSmQtT3VPUHVUNFNRc2dMc09aQURvOGttY3pUVjc4U3BRSV93VUNaVFdGMGpBQnp4Y0p1cVg3eUxCLTBtOGtXYVhNdGhac3piWDNZNUxFZFhFWFJNS3RoV1BQMVI2RWNTXzVvWFlKTzA2VVp3My1LVGxWZ09oVW1DT1lxcXlWZlJTWXhNZU15WnBiWWRWOUVEcGl6eWlPZzZoSnFEZHhYR1FsY0hsOEMxSXVBQjU1LUxoU095QmlBTDlFemF6c21WWXllaVRvamtlT0dJRDBJbGZxYw?oc=5",
+   "fonte": "Le HuffPost",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-20T12:37:03+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-fr",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://www.jpost.com/diaspora/antisemitism/article-918766",
+   "fonte": "The Jerusalem Post — Diaspora",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-20T12:11:56+00:00",
+   "via": null,
+   "feed": "jpost",
+   "categoria": "Imprensa especializada",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://www.jpost.com/diaspora/article-918764",
+   "fonte": "The Jerusalem Post — Diaspora",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-20T12:01:03+00:00",
+   "via": null,
+   "feed": "jpost",
+   "categoria": "Imprensa especializada",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://www.jta.org/2026/12/20/ideas/jewish-scholar-dov-waxman-wants-to-have-a-different-conversation-about-antisemitism",
+   "fonte": "Jewish Telegraphic Agency",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-20T11:45:00+00:00",
+   "via": null,
+   "feed": "jta",
+   "categoria": "Imprensa especializada",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE15Y1VnWDdiZkdkX3VKc3FFUzJRTVFYZmFYOHdJQW9WZUFqOVFQYW1xa2E2eVNWRnBJV2xtQ0pHR2pxckJsUkJtUVFLM2NrNldSSnJDSHN5UlFMYlJGbHlfVXlaYXRnU3R5YkE?oc=5",
+   "fonte": "El Cohete a la Luna",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-20T03:11:12+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-es",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE52NFRmYzBPYlUyQXJwcXNTT1pIQVpldVNpMjVNdFpobHcyUjM1UjFLUWZpOTViR1ZyaWdKM0NEbWhtWmhqMXFVUEpBV0M5amRBV3ZhV0ZHZkZqRFhHTXVnSEF3bFFMeWVHV2c?oc=5",
+   "fonte": "The Jerusalem Post",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-19T18:51:54+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-en-leis",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUEJuMHdoZ1hIZnlIUXJHWHg5TmRwbllzdEhleTVsZUl1anFlSXIzV3lfV2ptUF9lVmhpQkFja0FTRjlyV1NIXzhTVkFOcElVeTFsQ0VqTTRWYnNWeGRCSktkQTV3aFI1QzFfQ2w2UjJSQXlZU1dVcFZCRXdkTlh2WERhcE9uZjVjZ2dLS1pRSUxzT1pkS21BZXN2TWw2YTdfd0lVQjNXUDVTeEtjY2c?oc=5",
+   "fonte": "Atlantico",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-19T18:26:47+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-fr",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://forward.com/opinion/869427/ginette-kolinka-memorial-paris-holocaust-survivor-macron-lepen/",
+   "fonte": "The Forward",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-19T14:00:08+00:00",
+   "via": null,
+   "feed": "fwd",
+   "categoria": "Imprensa especializada",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://forward.com/culture/869523/a-christmas-carol-oy-hanukkah-merry-kwanzaa-czech-marionettes-madeleine-albright/",
+   "fonte": "The Forward",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-19T13:30:12+00:00",
+   "via": null,
+   "feed": "fwd",
+   "categoria": "Imprensa especializada",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://www.algemeiner.com/2026/12/18/paris-renames-square-honor-alfred-lucie-dreyfus-replacing-tribute-antisemitic-french-writer/",
+   "fonte": "The Algemeiner",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-18T22:11:19+00:00",
+   "via": null,
+   "feed": "alge",
+   "categoria": "Imprensa especializada",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://forward.com/fast-forward/869580/reform-judaism-is-moving-the-goalposts-on-israel-but-is-that-enough/",
+   "fonte": "The Forward",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-18T21:57:07+00:00",
+   "via": null,
+   "feed": "fwd",
+   "categoria": "Imprensa especializada",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://www.jta.org/2026/12/18/ny/a-magnificent-judaica-collection-auctioned-off-for-millions",
+   "fonte": "Jewish Telegraphic Agency",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-18T21:45:00+00:00",
+   "via": null,
+   "feed": "jta",
+   "categoria": "Imprensa especializada",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://standwithus.com/news/k-12/allderdice-student-urges-schools-to-confront-antisemitism/",
+   "fonte": "StandWithUs",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-18T21:30:14+00:00",
+   "via": null,
+   "feed": "swu",
+   "categoria": "Observatórios e entidades",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://www.jta.org/2026/12/18/global/frances-far-right-defends-attending-holocaust-survivors-tribute-over-her-familys-objections",
+   "fonte": "Jewish Telegraphic Agency",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-18T19:42:00+00:00",
+   "via": null,
+   "feed": "jta",
+   "categoria": "Imprensa especializada",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://www.algemeiner.com/2026/12/18/jesse-eisenberg-inviting-world-poland-will-country-adopt-implement-antisemitism-strategy/",
+   "fonte": "The Algemeiner",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-18T17:18:35+00:00",
+   "via": null,
+   "feed": "alge",
+   "categoria": "Imprensa especializada",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQY1c1TGhEc19YSE9vN0FoNEprWnF6SmkzMWkwbzhJRmRzSTYtMjl2ZEYwRmdfS2FLdjkyRGdDdlpzbTlCdnlIMDVMVHNtUFRaSkVuNGlKZVdZdG1IZGpFTE5URzY3d2FSRHgxeHYtd0VNR0JDQjRGMHdJbGQ1YzhLVnJxRTdqbmtDQWRLZlkwbHB1eTg?oc=5",
+   "fonte": "UNESCO",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-18T14:33:40+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-en",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://combatantisemitism.org/government-and-policy/antisemitism-has-no-place-in-missouri-governor-mike-kehoe-holds-ceremonial-signing-for-bill-combating-jew-hatred-in-states-public-schools/",
+   "fonte": "Combat Antisemitism Movement",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-18T14:23:35+00:00",
+   "via": null,
+   "feed": "cam",
+   "categoria": "Observatórios e entidades",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOa1plS3RqdXU0ZGdPeVRCcWhZZzdlX0R0d1RxYkNRTkV0TXBqQ1JuU0d1cl90VWpnUlBTbGhKdUxhRFltY0FZYVNvSERFd1dNSE56Y1pVN3pqaUo1ekc4RVBhRmw4WG5hNUFHTGlXNWFrV2VzYmZiRC1ha0ExQ05XTTlZalF1SUxTYzlmNEdjM1Jfb3hPMGVFZGhjNlhyaGtlQWpoSmpNaWRYTTEtNFpqTGI0SHh0MFVRc0xVeXZ0SWtyM25xWXpfTFRWUG9LZzRpbFpsMG9BR21NdklkUmNCR01SUHdyZw?oc=5",
+   "fonte": "Courrier international",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-18T14:15:28+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-fr",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://forward.com/opinion/869340/ten-commandments-supreme-court-texas-louisiana/",
+   "fonte": "The Forward",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-18T12:30:06+00:00",
+   "via": null,
+   "feed": "fwd",
+   "categoria": "Imprensa especializada",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://jewishjournal.com/events/movers-shakers/395186/l-a-jewish-film-fest-screening-jewish-educator-awards-luncheon-jewish-journal-gala/",
+   "fonte": "Jewish Journal",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-18T08:54:56+00:00",
+   "via": null,
+   "feed": "jj",
+   "categoria": "Imprensa especializada",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNUmRrVEpVNTNKOHRXXzNvRVY1VldYQnU4b0F5d1lWYy0wYVBOTFJuQmMyZVhmZzRZSXRxbmtvX3doOHhma3BQTXdWTUNoSk9iX0pHOXpfWkVNMWF1djlNTjhGaGUyTDFkbVpZWW04dWZsekF1Z2JlVUs5VndybW16RnBuWGNMWkZZZ3ZMajE4VVhWY3Y1SVZucjNJU2htNlNkdWhTWjV0cU96eGU2OEtLLUdDQXlrb3VoYzZJOFN3VVVob1JIQ1lEek9FUmJjRDMtYmN6dUNsMUY1Qk1ZcXV4dExqTXkxNVZ5SGVj?oc=5",
+   "fonte": "Franceinfo",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-18T07:51:10+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-fr",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQdUtnNWIwYUk5LV9UWHJVYnlDX0lqQ25zVlIxbXYzTV9WYmhSRVhCMEpxemlyelUwLVdiajNocVVkc0lvckF0MlpJR3B5ZklEeDRGZXItVXVEbzlwalM1XzJjLVhTRlhSb3duZEVvZTBiYVE0Z0pjQWJPRngzQ1dWU20xSU9vLXh0UzZSNnYtU2REMW1wQ2N5VnJGZU56VkExTHdMZVdRbVlfOFA5ZUZITlJGamExdUV4X3BDYkF1bk5QWF80UGplZ2FOeE9aLVNFVzBiNDJIeDhicno3U1R2UEZrYTV2WUd4ckJWSTYwWkFsVFdmaWJKeEJITWhFMy1rTUhEWk1Jb1dlR05FTlozN0tTQXQ4Zw?oc=5",
+   "fonte": "BFM",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-18T07:19:37+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-fr",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQdjJJV3U5S1hYN0tuVEdWTjdtYjlBOG5qcFZYS0RxOExBYWNTVFMtZ2pKS2RBanhpS3FmcGExT2ZjV2RGcDZqSnJCVjhGOE1SSnZtVmMxQlFUMDJKUWQyRnlmZHlJRXplZ0ZmdDNzVzBSVmpJNHAydzNQUlFTVGwxOXVoNGprSElxVHIzUmpzY1o4MmVaQ01INmJXNkI2aFpLQ1BHamV6WkxZeU9zMm14bms2RDV3MEFmVGFnaTRuX2k2ZDV3aXRPdG0wQUtDTnc4dmJIeEpQRGc1WHlsRU9TSnJfOW81U1ExckxKMkN6bHBWeXllSFZWX0FlTHc?oc=5",
+   "fonte": "Nice-Matin",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-18T06:00:03+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-fr",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOd0Vtd1g5b0pqQ3Jla0w0cGE0RzlUZHZwbm5EeFdPNG1jQnpGRVJRODAzYU1LaUZXdTBNam1nVmxDVUxOZ0NEclkyQXp4a25Od05TNzc3ODh3Q0d0TTVvbTZWYnZOUEVaY2c5QWJFelJEQjBKX0ttZzFNQTVzdm5mOXBDMmYyeXFHNXowOU5SbjZyWmRnSXN3alpSOEExR1ozOEk0MzBjLXAwa0Y4ZFFfMmRXQ29lY1pZUWhsVUhHMGNsb0pOQUZkUV90NlNMemY1YnpicHl3VG4wOU5vWXhENEwweVUzZmdwNXJYZThreXJXV3dDNXprNmx2bVF0RWdyT3ZPY0dmenllZzhwZXdmZnJB?oc=5",
+   "fonte": "Itón Gadol",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-18T05:39:00+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-es",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNXA2cjFQNHVSZEhSbzF6X242SVJydHVOb1pTUjVVZTVzQUt1VzhuaDFnTXBRNkF2Ui1EOEJtTUVjeWkycnhyaWxIQlQ2Nl80RmdUYS1qbXgtakVIRUVTWVN5emRJc1l2aHdodHluQmsxWHVGZFVDZVdaWk4wXzJIZHlseUhpeFRqYkJwczJGY1dwc1k3V1lsbHpvNnpyeC02XzJWZl9HbDJqdTN3N21OSnJ5alNPeXp4bGxhdk4wSjBPYU9rVTREaw?oc=5",
+   "fonte": "Politico",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-18T04:03:00+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-en",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOX29tTlEwSGJWUFVSYzJ5OWttN3BwYUVVUnRWWm1kdXN5dGV6ajVvUkM1UmVaZjIwZ1pIUmNHQi1ta1dPQjNHaGZLLWVRdlBWNjljUFNyTDEyTlp4WWUtUVBYbS1vR0QxVzZzbEVCTWcwZm5PRnFwbGpaUURLa0RSVDdTWWFOanhmdEZJQy0xdDFYVWVseV9HeGdqc2JRRlpVOGM3RU80VVNkYXA4WEJkakF6aERvbzNCSm0yeFluSlA0eHM?oc=5",
+   "fonte": "PBS",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-18T00:20:15+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-en",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://jewishjournal.com/community/395158/jewish-national-fund-usa-breakfast-commemorates-operation-entebbe-and-celebrates-israel/",
+   "fonte": "Jewish Journal",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-17T21:05:39+00:00",
+   "via": null,
+   "feed": "jj",
+   "categoria": "Imprensa especializada",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://forward.com/fast-forward/869229/meet-dani-issacsohn-the-jewish-lawmaker-who-shattered-ohios-gop-supermajority/",
+   "fonte": "The Forward",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-17T20:01:36+00:00",
+   "via": null,
+   "feed": "fwd",
+   "categoria": "Imprensa especializada",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQOXVYT1d2YkFNalk5Q0l6by1GQlpGbEd0Q3NDU0VqdnViWXJWalN3U0szUEc5bS00S0VYekFwYnNzVVhaUTE4RWx3ejZ2RUxSdHhidnB5SnpWMDhtUW9mS01pQ3J1VGlLaVFHdndNdEplQUp3QUZSUFoyWFROT0JyTk1jUzhkeGtXSnZ6ZzJXWVRtTWxiUU1xYXRuZUhFS3paY1RsQVVwNHVRRXMtWWRmNWppdTFuRzJBcUxYbEhmSF9KX3dZNHFPTEdqVDhVZU9YVUdTNGVMb1Vacm9JUUZvY0dvYw?oc=5",
+   "fonte": "Parlamentario",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-17T19:27:29+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-es",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://www.jta.org/2026/12/17/united-states/meet-dani-issacsohn-the-jewish-lawmaker-who-shattered-ohios-gop-supermajority",
+   "fonte": "Jewish Telegraphic Agency",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-17T19:07:21+00:00",
+   "via": null,
+   "feed": "jta",
+   "categoria": "Imprensa especializada",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://www.jta.org/2026/12/17/religion/schenectadys-last-orthodox-synagogue-prepares-to-shutter",
+   "fonte": "Jewish Telegraphic Agency",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-17T18:55:09+00:00",
+   "via": null,
+   "feed": "jta",
+   "categoria": "Imprensa especializada",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNM0t4ZzlycnM3cmdSYXRoZXhzZ09Xc1lrZEJVb1cwRDFfR2pGSEwwamlxMDRLdE5mVS1uNzQwM2ViTGlwTXB2S3lkblBaTTFiaWp5U2dpWlFJNllNTWRtQmdONlZsWGpXMHg4WndHUTh2bUNoVmhJVjZiV2FYREJTZU9KZll3X3dDZUJlOUtLUWhOV2ctTm85YkZ1NXNSMExxY1JIQ2VtQUVjR1A5MHc?oc=5",
+   "fonte": "Revista Raça Brasil",
+   "escopo": "br",
+   "publicado_em": "2026-12-17T18:00:00+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-br-racismo",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://combatantisemitism.org/special-features/analysis-antisemitism-and-the-battle-against-the-dsa-in-americas-city-halls/",
+   "fonte": "Combat Antisemitism Movement",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-17T17:51:22+00:00",
+   "via": null,
+   "feed": "cam",
+   "categoria": "Observatórios e entidades",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9IdEZTOThXRDRCeU9oakhfWTN5b1lUa0tmaWlLNzlhUWd3cG5mNmlvYTZ1UFdXcXh4VDFhd1dmN21KblI4T1NINHdwNHNpbzhST1pDUTNlblZvODA?oc=5",
+   "fonte": "BBC",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-17T17:21:41+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-en-leis",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNOWtieFdRV1hqWVNvY3YwVDVHZk5yeThaZm96NFhlVURjTHZETkJHWU1GZHlrOWZHTWQtOVVTMWI2VjFyRHlOTVg2Sk1QYXBtTi1TWHZMS1hGM2JOTWhiNTlFNEVyeFR5akJxb1FoN0MzWDd0NXVMTExQM1NNU0hlMXdkenJfSlltY09MOEJXaVU3eGRDcEU2ZkpWWVV0ZkoyQ05vNlA3dEdNcUVSbGl5RU4ybGZjNXAyb2x0OGxOUV9pYm85TWJjVWpCQ254alVIbFJ3WTZZc0ZacmJ0cjJwQVlsdENwbDc5THRkUFhZaTRUOXQxakJ2a1N1WdIBjwJBVV95cUxON0ZwMjJFLXQ1Q2E5Sl9OSHRWRjl4NGxkN24zSzVGaGo5bEdDN0FJTmUtSnlsbTlWamtycjdlVkdfdzJIMFdjNFBOUjBENHg4WkZ6Nm8tWi11MkRHaGJMZVp6R0xrY2RsTlI2ckdDamVrdFVRc1FQT2NZYklwLWtBakZ1dzU5cEpXbTdOdS1kcHR5VjRKdzFwbDk5SnpabGVNSTRtQU9sOU9ZektIZmxUNl9QX0lQUTk0ZkxxaVpoNXVCbFluWWM2QVJrZV9LVUdfbmN4ZW5teGZDcFdvakJSWG1GQ05LQXE4T2c0RFhJaTFYR3hSOU82LVRRUHMtcDNRSVJoMDlJdFlyMVNvY3BJ?oc=5",
+   "fonte": "EL PAÍS",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-17T15:55:35+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-es",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://combatantisemitism.org/interview/unfinished-business-pastor-dumisani-washington-on-realizing-mlks-vision-for-black-jewish-solidarity/",
+   "fonte": "Combat Antisemitism Movement",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-17T13:43:05+00:00",
+   "via": null,
+   "feed": "cam",
+   "categoria": "Observatórios e entidades",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://combatantisemitism.org/interview/the-great-alibi-a-qa-with-peter-theroux-on-iran-antisemitism-and-the-future-of-the-middle-east/",
+   "fonte": "Combat Antisemitism Movement",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-17T01:50:52+00:00",
+   "via": null,
+   "feed": "cam",
+   "categoria": "Observatórios e entidades",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9aLXNJOEVjOXpILVg2ZEJKMkc0bzUwOWctQVBWMmFNNmJkcFlUX3g4NTdkbGlwUWkxbjNWU2tJTzZPS1hiYVlHdnBjSzg2ZzZScGprRElB?oc=5",
+   "fonte": "Fox News",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-16T21:12:24+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-en-leis",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://combatantisemitism.org/cam-news/are-you-jewish-home-health-aide-accused-of-hate-crime-assault-on-elderly-manhattan-jewish-man/",
+   "fonte": "Combat Antisemitism Movement",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-16T16:27:23+00:00",
+   "via": null,
+   "feed": "cam",
+   "categoria": "Observatórios e entidades",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVDNzUGk3NTRzbFIyTmgzRk42eXh1Q0t1N0g1bXM4Wmk3clFUc25JbUZsM3JtZ2NRNUVLMXJPWjZYaXUtUXM2blpKRzZFV0pSZFlnQkFWdTFFMERzWWIyMVNnLWt4M0FQTHM1YVMwXzFHVlRseU1zZjJqcUdNZ1BoRnFRQmg1Vmo2a1o1OFVwUkhUVFEzOVVIWlA3SFU0RldGQm96ZDU2QQ?oc=5",
+   "fonte": "Campo Grande News",
+   "escopo": "br",
+   "publicado_em": "2026-12-16T12:49:00+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-br-justica",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://standwithus.com/news/standwithus-celebrates-25-years-of-international-growth-and-supporting-israel-and-combating-antisemitism/",
+   "fonte": "StandWithUs",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-16T12:37:24+00:00",
+   "via": null,
+   "feed": "swu",
+   "categoria": "Observatórios e entidades",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPak0xVEV0Vmx3SDdGSkdrZzNDOFljaHhmdTNTanJKck5vb2luOElLbjVRTTYxRFZkNHhBZkU3MTdNZUI0X1ZSblE4eXRqSTRTSFlmNUJLOTRNajJuMHByMWVHNEw1QjVPeFBmeE5XSUNDamlGWkZJUUZHejAtUHVjYXhKcnZMZ2w3cVBmSklsUkxFTWViWUhTbFp0VjdzNUVuUnJ0enF0aEhVczlQLU54MDJLRkpjTDFJM1BFRzVHT0xmMTdVZDgzX3c1d0tDZWxKSU10NTNwVGlPSWtMRUZvNnJudGk?oc=5",
+   "fonte": "Prensa Obrera",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-15T19:03:32+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-es",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcW1fVU5MdnVMZWQ5WUI1S2xzTmhwd29jb1hxQ282SEtsTm9TMXFCaUYxU2FNT09JLU80TlIzMURHWVk2TUhNdFgtVlRHNnkybml5ZDMza0Rrc3B0OWstMzhCckYzMEhtV2YyVkdWQ3ByN29hV1Vlc0tqTVp2VGludEdzM0FKZFdpSTdpa0pFM0N1Z0twVm5QbV81aThkaGZvcEtrd3hlQi04SEd3SE5nNw?oc=5",
+   "fonte": "Daily Bruin",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-15T06:57:00+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-en-leis",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPUlR6SFdnMlVfdnNTRGhZMlR6LW9NYjlYNFZ1aEwwcm9jSW54RWxEMjRQY2JhX1N3a3hIVEVYeURGUFIwT1BheEk2T21UUWxHTXFTbEtlQmhOalQtY2ZWdEltVW9CUGYwWGRhTkVPYW1femRzeGc1YkJoSWxmazY4M0hMRFpYaU12dEMwR2tXM2VaeHl1NGwyT0pCMlAyS2xHemxLZWh4aUctX2JsRkFmM09SSF90VHRkdkdSbVFUajhzN2c4TnZGRS1kazNTNWdvVDdyanVDdWhNUTZC?oc=5",
+   "fonte": "CartaCapital",
+   "escopo": "br",
+   "publicado_em": "2026-12-14T18:52:00+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-br-justica",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObURWOTJGOEt5RGtiNEtMY2VoUVBXRkxrY1hpSHdYOS1nRWRNckRDbndaWWR0WFNra19BdVhONXRpN1RMTnd0X2pvdDZkbzdxTnhnVGN5WWdSTVQzcUwzOVFselN4QXlTckliMjZHdUh3eFZ6VFhrb0g2ck5Kbk8wNm9telNVbzQxOFRTTS02c1BWaWQ0by14X2J2S3VBdVRXVmktLVVubEw5Q2pPUmpJLQ?oc=5",
+   "fonte": "Consultor Jurídico",
+   "escopo": "br",
+   "publicado_em": "2026-12-12T16:46:26+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-br",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQWGFKdkgzeEtGMDlEXzZyblNoZ2ZvVktoMUFQcHBwa1J0ZzhsS3AwNE1zbWVGVjJicXZ6RjJaWVFWblpzRHo2VTBNUEk0N25RZzFkOW54cWV0d3ZPMm53eDRwZW9fbmNYTURnajV2c0dxRHBRWVFMZXk0Z0VvZVluWHhyTGdFZmp2TXNhUXB2RU5xV1NmYUdlWWZPOTAtaHpyMmREOGlvVXE0M1dpeFktSUdrbmp5Q3JiY1E5c1FpS3Q5VzQ2VVJSWXUtamROc0RqR2RNU2ZsaE9taHl1R0R4YWlZN1NaeXVVTlZSTlJ0aFFxSWhjeVVxUFhJZFRvMnVocDZzbm53?oc=5",
+   "fonte": "Folha de S.Paulo",
+   "escopo": "br",
+   "publicado_em": "2026-12-11T08:00:00+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-br",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOOEViZE83RGRqMjhZa2c0eFZrMVd2Y2VBcS1nWURVZzV0UlpzYW1yLWhOMllwNXhWbkdsckVSVzZpRXc1V0RFZnJoTUkzdE5ZaHExTzhnY1BEZjlHV2xLQnhwaFI0ZnJ0anM0RUt3NFVzN2JFQW8zUDJucVBMSDRFOFF2ZHR6MGY5NVRwMEp1UnVEZEJiRnpzeFVYczZsZ3RDdXFGbkpqZllhbkk2V3liR2R0S2J1UQ?oc=5",
+   "fonte": "Metrópoles",
+   "escopo": "br",
+   "publicado_em": "2026-12-10T08:00:00+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-br-justica",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRzBlQU1GSkwyMldRT1d3LTdIckpQZjdENmpnT0E1WXZXX2tlWmt1dWhXN2U4X1B1b3ZtUTVkakZ1LTE2Z0hhUWF1NE5UeXBrM212RzEzQ3RQbkl0MHQ5Vm5jYjdKdlRWeXVNQUdzVmlhZkVRSHVWNURQRU5OcW5zcVU2VzZURWFBUHhMT21sYjdOSkstbnZhX0JnVGhMaWQ0VnBYbWJ4X3p0elRaVk1iM21tQUQycGxGTWc0eFdR?oc=5",
+   "fonte": "Comunica UFU",
+   "escopo": "br",
+   "publicado_em": "2026-12-08T18:16:00+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-br",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://standwithus.com/news/standwithus-podcast-25-years-of-standwithus-and-the-fight-against-antisemitism/",
+   "fonte": "StandWithUs",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-08T12:26:54+00:00",
+   "via": null,
+   "feed": "swu",
+   "categoria": "Observatórios e entidades",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPQU1kLW9SMWZiWXJxbW1JdTh0YXY5bTBCSThfMVo3ODczNW5Vckg3QXZROUw1MVB2Mmd6RDBkNHNPSXZGTFlCR3V4MjVvZDBwdnh3X3JGZ05kRWNZSjBuSlJiU2lfSU9NdnBtUEFTTWZCMGxRTjRzeXUwX3RDN2NBbHdSMzc0T0FLd01EdU5FdzZhWG5fand3Qy14WjU0MmhxSXBINEhNMnRvUHM2WGpaVEJSQWpoR29tbFV4MURVMjhlZkFQ?oc=5",
+   "fonte": "Anadolu Ajansı",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-07T19:11:15+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-en-leis",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://fathomjournal.org/proximity-and-distance-palestinians-and-jewish-israelis-in-a-b-yehoshuas-the-liberated-bride/",
+   "fonte": "Fathom Journal",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-06T10:43:42+00:00",
+   "via": null,
+   "feed": "fathom",
+   "categoria": "Imprensa especializada",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQR1F5WkZoU3RsSjBjZDNOSXZLQlMyWUtaQW5qRTlsMFpneDA1b2pVWkI4aV81ejZxS1Y3ckNmbTNUcXBhNm53d0ZGMUQ0aHpnd3FjYjJfaThuMXJzUGdOeFY1dUZYM3Nlbi1sYm1aWFM2aVFTS19yUHJJSEhGYVFZS0J1ZVlLU3RFYWF4dHQ0QlhYa3JWbWdCQm91bkpsdjQ?oc=5",
+   "fonte": "CAIR California",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-04T08:00:00+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-en-leis",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://fathomjournal.org/a-cage-goes-in-search-of-a-bird-the-a-priori-of-antisemitism/",
+   "fonte": "Fathom Journal",
+   "escopo": "mundo",
+   "publicado_em": "2026-11-24T20:27:49+00:00",
+   "via": null,
+   "feed": "fathom",
+   "categoria": "Imprensa especializada",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNYXlabGtxdzd6UHR4dUFtRkE5c1ZPaXhIOEZVeHFjd01GSXJzSFJBaUdpYURWZmxQQzVBZzBZUnBzZ0gyelF1SU5SRmJ3MlpwMGpiR0pSMWRZM0QzbHM5NTNmSGRraWRKSGx0Vi0xbDc2eDJnNTE5UWVGS3JzZUsxYXN0QkZBS0VFVzNlZlhXQi1CUFRNdVpMeG9taUFyYXFmMm1xanJqNGR4UGFiU2IxYlMyYmRsMmJRREJla0o3WlZPMURkMjVkbGYtZTM4czlhUWQ4Tm93ZzRGZUpfZDZKMkhrY0RJb2hDZWc?oc=5",
+   "fonte": "IFSP",
+   "escopo": "br",
+   "publicado_em": "2026-11-22T08:00:00+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-br-racismo",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQNTBwd0lWYTN2WUxwVzlJdnA4b0NiVzJmejVDYTQxMmViTmg1MmI2QWVOSDdnck9ieTY2eXpjc21aUERCNXNqemFTakpWVkJOYVBCYXVISF8yb1lmcl8tc1VtcHhXV1RrWkNEQWxTb2lqRVZ6OXJ3aEpNVmFrY2RKWFg0d3AtWFF3OTBIVDBxUUNZRnFTVWJnVWZZS2NlRWtBeVVEdWJWLWFwN2ltMWloV1FiMUhGcGpWR0NHY2doU21FUFl3TC14NEtYRlJhRmRwSDZkT0ZLTG96TU50cmowckxqWQ?oc=5",
+   "fonte": "Ministério Público Federal",
+   "escopo": "br",
+   "publicado_em": "2026-11-19T08:00:00+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-br-racismo",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://standwithus.com/news/webinar-recording-building-jewish-educator-networks-across-the-country/",
+   "fonte": "StandWithUs",
+   "escopo": "mundo",
+   "publicado_em": "2026-11-17T23:19:34+00:00",
+   "via": null,
+   "feed": "swu",
+   "categoria": "Observatórios e entidades",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://standwithus.com/news/legal/national-jewish-advocacy-center-and-standwithus-take-legal-action-over-antisemitic-assault-outside-manhattan-israeli-restaurant/",
+   "fonte": "StandWithUs",
+   "escopo": "mundo",
+   "publicado_em": "2026-11-16T22:14:21+00:00",
+   "via": null,
+   "feed": "swu",
+   "categoria": "Observatórios e entidades",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUm1xeGwxRnJSbE9ybFB2TlV5aWR4ZXdKeElaMWU0d0gwYVlJai1qLVZIb1hsa1RvX1MyQmVDdzdMWEFJVjNJRzNPcEFZM2FZWFhhZXFxTi1fU2dSVHYxTkJ1MVlLdC1Rb3pTNEVPNjV3MU1wa25LN3ZhV1FxLWJ4Q3BieVl3dlE0RERuWnJuczQ5eXVNaF9CWVY2S1Q2eVUyeThlWFNOOE82bzQ?oc=5",
+   "fonte": "Agência Brasília",
+   "escopo": "br",
+   "publicado_em": "2026-11-06T08:00:00+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-br-racismo",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNUlAxaFBFdXhUUFFvZEM3SUxDdk0xaTAxaG54YmFROEFlZkh0NU9GaVYybVI0dzA5aU1oNkxoblBrNm5rTUlCMHF0TVh0S0xCQWMxUE1peElLMy1mLVVPNVpHT1B0dndUeVBJV1A4SGZCbW5JSTdXNU9aajNuWjlUNF9OUkxsTVp0azAxSGhRM1BGSzRxM1QtZVJ6aTZVTWZCY045eVRkZno1T1duTnhKNHBWN0x3WHo2SGZ5c3RlV1habkJfb3FtbzZuTHhGVS0wOVE?oc=5",
+   "fonte": "Alô Alô Bahia",
+   "escopo": "br",
+   "publicado_em": "2026-09-21T07:00:00+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-br-justica",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQd3Y4LTJQaEVMSHpGNEZHTW03dHBqLTBKaXNZbktVT3NQckVqeFE4alpab1RBTWNGcWdUZXJlTDR2SE9hYXgzNFpVTlBDTm5iUXNfM2RSV3lOTFNmOGluM2hWVEpUYVg3eWU3alJwcGNxZDFpdy0xVHl3NWtfNFJWSURBZDZJQldydXgxcjZiY09JbEdSMHY4ejNFVS0ydHhHRUpBUnVFVVZBTFBFYVV5SnNFOUVSc3RFSWttWlMycnpLLXc?oc=5",
+   "fonte": "Jornal Correio",
+   "escopo": "br",
+   "publicado_em": "2026-09-18T07:00:00+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-br-justica",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQcW5QVjRDamE5YnNfTXYycTBhQUFJeHBiQ3FTekxpYnRXNXFWWGhQZEE2bDdSVEpMME40ZThJSm9sNlF2eVZZY0lQQThlTlZzZ1Nub0hvZmlXOEZvMWpua0MxenBueE1hVnU0eEREdUxGNmlJRVk3cFFGWHM1VDFob0taYms1Z3p5ZW50dzlSdUtvQTJvQ00wWE52RkU3OFU4UFlmeG9TQXZNakRWc3VmdVVjMkg5Rmoxb2dmMjVOVW0zSGFiUzhjLVFTbkc4MWVnSk1zbEYtQV9HYXRwenZDLXB2RzE?oc=5",
+   "fonte": "www.gov.br",
+   "escopo": "br",
+   "publicado_em": "2026-07-02T07:00:00+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-br-racismo",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPQ1VPLVJremxsMERrRDZDLVMyeHVyaXVPVUtleEEwbEZtMjdSTF9nS3lXak8xUlk2Z0JGeUlSWmxYT1QtSWtYek1kSngzUWd3eFFpZ1N1M1plaDF1emRHNE00TkUxV05zS20xOWJRMzlRc3I0LTZpc0tlc2dnaGxMMkI0Zkk3eWQ1TFFwYzk3cDV5NFowSF93UXQxN1JKcGhlSzYzWHNlNWkxNGFxU0N2elcwbDJmQmFSSl90ek9qaHlJM1df?oc=5",
+   "fonte": "Portal da Câmara dos Deputados",
+   "escopo": "br",
+   "publicado_em": "2026-06-12T07:00:00+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-br-racismo",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  }
+ ]
+}
