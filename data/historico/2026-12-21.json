@@ -2,16 +2,86 @@
  "esquema": "instantaneo-diario/1",
  "dia": "2026-12-21",
  "semana_iso": "2026-S52",
- "atualizado_em": "2026-12-21T05:06:23+00:00",
+ "atualizado_em": "2026-12-21T14:50:42+00:00",
  "fontes_consultadas": 21,
  "fontes_com_falha": [
   "The Times of Israel: HTTPError",
   "Supremo Tribunal Federal: HTTPError"
  ],
- "total": 74,
- "no_brasil": 17,
- "no_mundo": 57,
+ "total": 86,
+ "no_brasil": 18,
+ "no_mundo": 68,
  "itens": [
+  {
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQMDdJd2RDZVdDb1BoNFJhT2YxM1dvZzV5YlduV3FSZmNyNjdsODVmaFVHcjhCRmczVzJwSTl2eVVBeXFJNEZHLWFwT0wtMVExOUJWWkdDZEhCSEdVZjlfYVZ3bm1SWklrVW91dUJTbHQtcHNjQ2w4RklqSFY1aXBzSE1sODRmcl96WXZBbTFnYTEwSmZCLV9qSDlpQlRxdGM2NUVxSkFkdGFhV0xmSXZzdEFPZk1nQ2hyQXRseVROTi1heFl5REluSlNLanFtZWl0Z1hTaWExT3hVRDNqa3lDeko1SHR0YjA?oc=5",
+   "fonte": "Itón Gadol",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-21T14:21:03+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-es",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://www.jpost.com/diaspora/article-918882",
+   "fonte": "The Jerusalem Post — Diaspora",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-21T13:37:30+00:00",
+   "via": null,
+   "feed": "jpost",
+   "categoria": "Imprensa especializada",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNd3cyTkM1MUZ2SWw1TDYxczBFeWp1U3V1OVpQc0k2VWttamNjSVBsSkc0MHVyV3N5eGR2emV1VkVzS3pCeENzUHFncWx4Sk1IU2R5T3B5ckptVG5IUnlzQjJMMkFsTVBIVEJXOGNTRHVMN0ZDbGRLMTFNOXhRWS1xWVM1OE4zaWtBQWNMYUNoV1dDWXZqSDJWT3NpWjNJbnRCWlJwSWVjdTJtczZaX2hTVlR5Q1hQT25Vazl2ZGFwaDhQcC1qdWFjRlJMWU8?oc=5",
+   "fonte": "20 Minutes",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-21T11:15:00+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-fr",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://www.jta.org/2026/12/21/united-states/republican-ags-oppose-montgomery-county-ban-on-gun-carrying-near-synagogues",
+   "fonte": "Jewish Telegraphic Agency",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-21T11:09:42+00:00",
+   "via": null,
+   "feed": "jta",
+   "categoria": "Imprensa especializada",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://www.jpost.com/diaspora/antisemitism/article-918864",
+   "fonte": "The Jerusalem Post — Diaspora",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-21T10:56:02+00:00",
+   "via": null,
+   "feed": "jpost",
+   "categoria": "Imprensa especializada",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://www.jpost.com/diaspora/antisemitism/article-918858",
+   "fonte": "The Jerusalem Post — Diaspora",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-21T10:24:33+00:00",
+   "via": null,
+   "feed": "jpost",
+   "categoria": "Imprensa especializada",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQamltemN5a1Awd21KamFCUmM1OXJ6RXFsYXAyNkcwWDBGWlJuZ0tFTlBiWGxQdFJ6SDZqWV9reWJ5Nnl5TkZmNzRZLXJvYm0tV0I0bGtVbmFIRnBxdlFZdHl4WU04UzRja1B0REQyTWd6S0s2ZmFnTUpZNHBZbDdaaGozX0FEa2ZlRU1OekhYaEI1UWFUdXFIbE5mUGtqQmR1Mk1ld25hcXBZODVQd0o0?oc=5",
+   "fonte": "ABC News & Headlines – Australian Broadcasting Corporation",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-21T06:41:04+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-en-leis",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
   {
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbGVSMUVnSlZfaTFoZk9kOFJkQXAwa2tOU0tDN1MydWN5SkpQdjNNZndOVGpYM3NkZlJtU1VteGM5STlXMEcwS1V6RC1fTzhncGdpN0tqWHJycVh4RXZqQnZ3MHF4emo4MHBUS1lveGMxUEZyUC1fUkxsUFNWSGpIRmJCQVBlaUIzX1JVM0E5aGZFVEJ4LUN6S2g0MEFDNmxwcVhTRWs4NGs?oc=5",
    "fonte": "Council of Bishops",
@@ -19,6 +89,16 @@
    "publicado_em": "2026-12-21T05:00:35+00:00",
    "via": "Google Notícias",
    "feed": "radar-en",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxOcVRkMHc0dXR3UzA0M1JQLXFhTVpQWXV2UUVkT2dyQ29EMG5DLTBIdTVEWS01UlFwNktOQWJRNGprTjczdllyR0lpWVktOGk0RV8zVk04dk1JRUN6S2tuVUp1QzVyejZrQmYyV0YyMUtWMFQ5alZiNGxsbC1OQkMzN3VBMHdwODg3ZjJzN3UtTnUzU2FaVS1IcHJ1UnpLQVVPT0tKYkliSEhUYktqX2lqNEdHMlk2V1BBVnU3T09oZTJURUNkS3pWZDUtUThLYW5jQXU4UFo4WmtCRnpCb05ZOXRXOG9FR3ZBVzdGemE0OUZHNEZSNndvaXdsalR3eTdmeUFNby1DZlR1d3ktZzdWWDlSMlZ5ak9aNnR4VHlPQTZySWlzN2VuX083UHJua0dYZXVDUVd6eEdYaFRKZU9HemhmX1dWMDlpZVdFdk41bERTODlnWEtpcA?oc=5",
+   "fonte": "franceinfo",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-21T04:54:56+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-fr",
    "categoria": "Radar por palavras-chave",
    "tema": "Notícia sobre antissemitismo e temas correlatos"
   },
@@ -63,6 +143,16 @@
    "tema": "Notícia sobre antissemitismo e temas correlatos"
   },
   {
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5mQUVLS1lmNDZZc1YxUWFtR2hpalMxb042cUVjTXFYQkt2QlFaNUxaRjVUZEROQTVqVm50Vy1UeUlBTUJyS2lybVNiOVVQYWhEa1NVTlgxS19HbkFkTUc0MUtvcVBvX3lUNHVYNmxTekJCYlNORmFvUGE5NWQ?oc=5",
+   "fonte": "Le Devoir",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-20T23:07:00+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-fr",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
    "link": "https://www.algemeiner.com/2026/12/20/over-130-jewish-and-arab-municipal-leaders-across-israel-unite-against-racist-violence/",
    "fonte": "The Algemeiner",
    "escopo": "mundo",
@@ -77,6 +167,16 @@
    "fonte": "Diário do Centro do Mundo",
    "escopo": "br",
    "publicado_em": "2026-12-20T18:43:00+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-br",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1kZUpRQXRpa3Raa3BSR1dtdkYxRVltYUxnWk9HNkh2aHFKT05vWUpLRzByVmJ4bnEtSXlwWS1vOElRb2RmcS1wSS1uZ0kzcVR4NFNYS3BXbnpZMjJLMEZoY1U1UjJTVTdPT09DQzg3NmZSVnM2RXRfeg?oc=5",
+   "fonte": "Intercultural Networks Group (ING)",
+   "escopo": "br",
+   "publicado_em": "2026-12-20T16:41:42+00:00",
    "via": "Google Notícias",
    "feed": "radar-br",
    "categoria": "Radar por palavras-chave",
@@ -330,6 +430,16 @@
    "via": null,
    "feed": "jj",
    "categoria": "Imprensa especializada",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBxRnNldnFQbVE3amVrY3RtZHJ1OWo2cHRkemVuY1c0SGNBYjVUQTdhX3JJcnl0RWFPUHdBZFh4Rm5YSHlNRExrTkZuQzhkYjQxNlc5cnRIT1E?oc=5",
+   "fonte": "Britannica",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-18T08:00:00+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-en",
+   "categoria": "Radar por palavras-chave",
    "tema": "Notícia sobre antissemitismo e temas correlatos"
   },
   {
@@ -690,6 +800,16 @@
    "via": null,
    "feed": "swu",
    "categoria": "Observatórios e entidades",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOY1REQTNaS2JUQWVJOVR3X3FqaXRQUUJpdXF3eGZpOFBYS0s4RzBBMTAycFBqRTFMckRaSi1LbkNTLVJfaDVYaXVReGxNZnljZExUM0J2Uk9CTUhCYzkwXzBmM0h0dkQ3V0xtUVJod1pLZkdMNGd6MTNuQUw0WGxla19MQ3Rib3Y0bU1vVFJDU0NKOFNZN2xuX3MtN05EX3VleGZnOXltS2ZUczBvN0dod2I0eU8tS01DT1VBZ0N2OWptd3Q0SnVrZ0RJYTI4cDJfdjFCVlZvZkFEZ1NlckphQTdXUUt3Qm9HQWJ5bXVuMF9VYlhpS0w5QzFR?oc=5",
+   "fonte": "Amnesty International",
+   "escopo": "mundo",
+   "publicado_em": "2026-11-17T08:00:00+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-es",
+   "categoria": "Radar por palavras-chave",
    "tema": "Notícia sobre antissemitismo e temas correlatos"
   },
   {
