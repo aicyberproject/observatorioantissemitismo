@@ -2,16 +2,86 @@
  "esquema": "instantaneo-diario/1",
  "dia": "2026-12-24",
  "semana_iso": "2026-S52",
- "atualizado_em": "2026-12-24T08:37:43+00:00",
+ "atualizado_em": "2026-12-24T17:08:49+00:00",
  "fontes_consultadas": 21,
  "fontes_com_falha": [
   "The Times of Israel: HTTPError",
   "Supremo Tribunal Federal: HTTPError"
  ],
- "total": 76,
- "no_brasil": 19,
- "no_mundo": 57,
+ "total": 88,
+ "no_brasil": 20,
+ "no_mundo": 68,
  "itens": [
+  {
+   "link": "https://www.jpost.com/diaspora/antisemitism/article-919309",
+   "fonte": "The Jerusalem Post — Diaspora",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-24T16:59:56+00:00",
+   "via": null,
+   "feed": "jpost",
+   "categoria": "Imprensa especializada",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://www.jpost.com/diaspora/antisemitism/article-919307",
+   "fonte": "The Jerusalem Post — Diaspora",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-24T16:22:35+00:00",
+   "via": null,
+   "feed": "jpost",
+   "categoria": "Imprensa especializada",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRFQ3ME1mb1o1eERJelN0WlYxcmtmVFNGcEtraS1LYzhEcFJQblpPMG5JREsyOU4zT1h6UkI1b09kTTRvVUdZZEkwWGczOGpDTFVKOThRY0VRVlVmZ01pZHdFTVpGU1FJMWVacmVFLXVCZ1FRc1A1QTI5N19hUVROTGtGR2JYV3M0NUtHaEw4TTEwOERSSVFuWg?oc=5",
+   "fonte": "JNS",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-24T15:29:13+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-en",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdmtFY1pUX2JPRDVVWjI5TW94cHl6cVUtVzFzVVM0eDNLSy1JdkxOSVJoQ2x4REdXT3d2Si1wSHJpd1gyZUV1S1kxUHM2bjBaMVBtaVlSckJkYlhsSTkxV210eS1LWFBkQUpSOERWMzBuM1V4YmhjZXV4YWVIa0h5cXJrbXc1dmlkd1ZYM3RCemZPS0pSUHVXbTdkNHBySXMyU1BQZjk5bnNaRnY1Xzh4Yw?oc=5",
+   "fonte": "Enlace Judío",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-24T15:28:45+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-es",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVURBVUxEQWx1RkhWOS1HQjRxNUdkeXl0UGhnZDRSZ0lvel9DZWU5YnJ2REgzRVh2VnRmMlUzenBCRmRVR0FlTEZSN1BWMHZOSXJPa3Q5eHMwME9FUFUyNVVNM0FMdnhXamR0TE5XU2c4Ni1SMUhKRTU0cDNERGJfNTlqeGRaaUs1MWxRSHVDRHZCTlRVYTJBT3RhTEJvY3Nic09iN3RDdW1KdVZDN0pmajlKWi1xVHlNb0YyTk1xS2c?oc=5",
+   "fonte": "The Media Line",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-24T12:33:58+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-en",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://www.jta.org/2026/12/24/ny/manhattans-upper-west-side-may-get-a-more-moderate-jewish-voice-in-congress",
+   "fonte": "Jewish Telegraphic Agency",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-24T10:00:00+00:00",
+   "via": null,
+   "feed": "jta",
+   "categoria": "Imprensa especializada",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNaHhBejFuZ2p0dmdibk5FTkNIQlpsTGFhT2U3N0VPZXZsS2VOZTg5dEIwLUxhQVJHUDdsVURvbDk2LUc1TGFmLXBodWtNUDEtc0VuUDZiT1dPMzlnX25MSmNxOWFJQTdWRVBxcHVpSzJ1RV9zd2NzdHcxRldzXzFTVkVZdUtBeVhuaWRzdDdralR6c0dnLU5TcUpyS21WcmZrbTZYUmZOaVRQY3ljZ09pOHZNTDJkU05yTlhUTnVYMkpDTnNZUTRxVTREWQ?oc=5",
+   "fonte": "Paris Match",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-24T09:44:34+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-fr",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
   {
    "link": "https://www.jpost.com/diaspora/article-919213",
    "fonte": "The Jerusalem Post — Diaspora",
@@ -20,6 +90,16 @@
    "via": null,
    "feed": "jpost",
    "categoria": "Imprensa especializada",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTzZUd0tHdWZHQzNhTzB2TnZaR2RBRnFfa1hVVjNXQ3JYS1Z6Z0JaY1pEczB5TUh0eV9mZ1pybVowUDZnc0JrMWtvYnVxSmczM2h3eGg2S3kyOHkzM19iQUxXdGVPYTY3bThSaGk0WlI0MDZJcVd4OG5rYjIxZ3NPMkY4ZlJGMGVoODVEbm9Nb1ZzUQ?oc=5",
+   "fonte": "Fig City News",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-24T04:03:27+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-en",
+   "categoria": "Radar por palavras-chave",
    "tema": "Notícia sobre antissemitismo e temas correlatos"
   },
   {
@@ -343,6 +423,16 @@
    "tema": "Notícia sobre antissemitismo e temas correlatos"
   },
   {
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNT1BnQUFCV3dyc1dxUUYwbllyd2p4eU9lMUhCcnBUV0pNaElMWnpWbnRUQjlDZUZsa2VKMFU1X0QwYlJyX1hfc09HX2t2aVBCZXFxbDJycUdhVzJKbVZUQnotYUcyaFg0bnY5azl5cFJKNGZMOXRFV2puQUR0bk4xYVFBX1kyYXJXamRkaFVUU1ZQbU4tMm5ZSl9zbTdCWk1FbGNCNWdMV190QmUxVzJwOTVQNy03NGRGUVdZWG1n?oc=5",
+   "fonte": "Daily Journal",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-21T23:26:12+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-en-leis",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
    "link": "https://www.jta.org/2026/12/21/united-states/buffalo-gunman-who-spread-antisemitic-conspiracy-theory-convicted-of-hate-crime-charges",
    "fonte": "Jewish Telegraphic Agency",
    "escopo": "mundo",
@@ -370,6 +460,16 @@
    "via": null,
    "feed": "jta",
    "categoria": "Imprensa especializada",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBKWXJpWS1PdEpCNjNieW4ySTVWSTBxdlU4WWpzNUtYT3NoTnlIa2M3N2YyczhBLTFHR1pIaVpSSlNIY29kYTc2bVBUWXlYYXVxOUpzaFIxN3MzWkhZTlRvUUkycHM2dTctdkE?oc=5",
+   "fonte": "The Jerusalem Post",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-21T20:00:30+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-en-leis",
+   "categoria": "Radar por palavras-chave",
    "tema": "Notícia sobre antissemitismo e temas correlatos"
   },
   {
@@ -550,6 +650,26 @@
    "via": null,
    "feed": "swu",
    "categoria": "Observatórios e entidades",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPS09BZFNuakdzWHJTLVNTT2hWNnplMTBFRWl3TG50M1Q5SWJkbEJfcmF3NVVucGxUV2dVMmxKdktnakRUSjdkUi1Cbnd4MnhqaFhfYjkxcUkzT0xpdmlDU3pLLTVRdUhRYkQ1X2otS0tpOWNKS1F0WTViUGs2NVVURzRvOGg4MXNPTGFqZ0ttczh4UFBQQS02eWI4Y01HMk1LQ3pDc1lkNnpUXy1XLVRzaHhJOA?oc=5",
+   "fonte": "Assembleia Legislativa do Estado de Santa Catarina",
+   "escopo": "br",
+   "publicado_em": "2026-12-16T11:11:55+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-br-racismo",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPak0xVEV0Vmx3SDdGSkdrZzNDOFljaHhmdTNTanJKck5vb2luOElLbjVRTTYxRFZkNHhBZkU3MTdNZUI0X1ZSblE4eXRqSTRTSFlmNUJLOTRNajJuMHByMWVHNEw1QjVPeFBmeE5XSUNDamlGWkZJUUZHejAtUHVjYXhKcnZMZ2w3cVBmSklsUkxFTWViWUhTbFp0VjdzNUVuUnJ0enF0aEhVczlQLU54MDJLRkpjTDFJM1BFRzVHT0xmMTdVZDgzX3c1d0tDZWxKSU10NTNwVGlPSWtMRUZvNnJudGk?oc=5",
+   "fonte": "Prensa Obrera",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-15T19:03:32+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-es",
+   "categoria": "Radar por palavras-chave",
    "tema": "Notícia sobre antissemitismo e temas correlatos"
   },
   {
