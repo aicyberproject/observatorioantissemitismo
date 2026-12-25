@@ -2,16 +2,66 @@
  "esquema": "instantaneo-diario/1",
  "dia": "2026-12-25",
  "semana_iso": "2026-S52",
- "atualizado_em": "2026-12-25T05:37:15+00:00",
+ "atualizado_em": "2026-12-25T13:28:55+00:00",
  "fontes_consultadas": 21,
  "fontes_com_falha": [
   "The Times of Israel: HTTPError",
   "Supremo Tribunal Federal: HTTPError"
  ],
- "total": 74,
+ "total": 82,
  "no_brasil": 18,
- "no_mundo": 56,
+ "no_mundo": 64,
  "itens": [
+  {
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQQ0tpNG9YTnl5ZEdITEdEcW9ZSGk1Sll0aDAxVnRDdDgtM29HeUpIMjU4Y2g1dzVpQlBhWlBOTW9Xams1Sk41Zzl6aEVhUHJzNnJKWktHU0otZjhZaG10MnJoUVFLQjRoRHJHNnZMTDgtOTAyLTdDekUzZTRBN2gwaDlwbTFMSW42U2QydXhhb0RZeWc1YXVMY2c0ME13OWhFRnljcENUaTRtN2dkWjZxWHlMTmh0LXppM3JMbnY0ejdQd084NjVlS1ZEbXZTNUZoUExlUGtIczI3SzQ?oc=5",
+   "fonte": "Itón Gadol",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-25T13:05:31+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-es",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://www.algemeiner.com/2026/12/25/diaspora-jewish-enlistment-israeli-military-volunteer-program-nearly-doubles-since-outbreak-gaza-war/",
+   "fonte": "The Algemeiner",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-25T11:58:27+00:00",
+   "via": null,
+   "feed": "alge",
+   "categoria": "Imprensa especializada",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://forward.com/news/870315/supreme-court-kentucky-church-shrine-mary/",
+   "fonte": "The Forward",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-25T11:00:57+00:00",
+   "via": null,
+   "feed": "fwd",
+   "categoria": "Imprensa especializada",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://www.jta.org/2026/12/25/sports/from-the-olympics-to-dwts-the-top-10-jewish-sports-moments-of-2026",
+   "fonte": "Jewish Telegraphic Agency",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-25T10:20:00+00:00",
+   "via": null,
+   "feed": "jta",
+   "categoria": "Imprensa especializada",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQdE9pb3hFdlpCRjZtZWp1YzhIVDB2ejY3SFRJVVNoeDJlSUpfa0FPX3ViRVdqT3VMSkNuRERpNTJwOUJhVmhHX3liaGRnM3NueTBGa2gxQjNYNGkwWlA5ZVIxYzQ2ek8xY0FJbWR2aGVXdkE5R0RWUFRpUmp6c2ppVmtycTRzSHduRWR2MFpqOWtSLVlFZHljUHUwRVlaWUpYOXFSd3d4QlJHN0JnbWV0X01aUGFiX1pyRUJWU3FxS3pRcTdXM0NoRVBaQ2piQmpyTEE?oc=5",
+   "fonte": "i24NEWS",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-25T08:12:19+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-fr",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
   {
    "link": "https://www.jpost.com/diaspora/article-919343",
    "fonte": "The Jerusalem Post — Diaspora",
@@ -203,6 +253,16 @@
    "tema": "Notícia sobre antissemitismo e temas correlatos"
   },
   {
+   "link": "https://forward.com/fast-forward/870291/manhattans-upper-west-side-may-get-a-more-moderate-jewish-voice-in-congress/",
+   "fonte": "The Forward",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-24T11:15:23+00:00",
+   "via": null,
+   "feed": "fwd",
+   "categoria": "Imprensa especializada",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
    "link": "https://forward.com/fast-forward/870270/jewish-conservatives-hope-far-right-criticism-of-jd-vance-boosts-rubio/",
    "fonte": "The Forward",
    "escopo": "mundo",
@@ -323,6 +383,16 @@
    "tema": "Notícia sobre antissemitismo e temas correlatos"
   },
   {
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9VMlNZLUJyNnd2Nzc3MVh3OUFIa0N6Y3lkTnI0Ym1WV2NKSjRwUm8tbks0U1hwSVlRRThRUE1CY19Bdk9KVFE3QVluV1pUN256djdFcWRIV05sSGVJVDNxZkY0N2hRTnhrOFE?oc=5",
+   "fonte": "The Jerusalem Post",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-22T17:00:07+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-en-leis",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
    "link": "https://combatantisemitism.org/government-and-policy/cam-welcomes-congressional-passage-of-bill-to-grant-us-national-historical-park-status-to-fort-ontario-holocaust-refugee-shelter/",
    "fonte": "Combat Antisemitism Movement",
    "escopo": "mundo",
@@ -399,6 +469,16 @@
    "publicado_em": "2026-12-21T23:26:12+00:00",
    "via": "Google Notícias",
    "feed": "radar-en-leis",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPc1dhQTg2d3l6ckNBZlVaa25weXo3cHl6UVRSZExKVk1WWF8tV3ZoZ1FfMXB4eUdnQ0lHUVBTbWtsTVBSUnlyMVg4U0xJaExXb1VEbGgtTW1Xd00zMHBGWTZjanE2WkpqekdHYkYycHZ6TGRnYzZtV3NNNk52c0tNSFJ3djdnbmVTVHBDbGdzaw?oc=5",
+   "fonte": "City Journal",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-21T22:07:05+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-en",
    "categoria": "Radar por palavras-chave",
    "tema": "Notícia sobre antissemitismo e temas correlatos"
   },
