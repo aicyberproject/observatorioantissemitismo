@@ -2,16 +2,86 @@
  "esquema": "instantaneo-diario/1",
  "dia": "2026-12-25",
  "semana_iso": "2026-S52",
- "atualizado_em": "2026-12-25T13:28:55+00:00",
+ "atualizado_em": "2026-12-25T19:41:02+00:00",
  "fontes_consultadas": 21,
  "fontes_com_falha": [
   "The Times of Israel: HTTPError",
   "Supremo Tribunal Federal: HTTPError"
  ],
- "total": 82,
+ "total": 92,
  "no_brasil": 18,
- "no_mundo": 64,
+ "no_mundo": 74,
  "itens": [
+  {
+   "link": "https://www.jpost.com/diaspora/article-919286",
+   "fonte": "The Jerusalem Post — Diaspora",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-25T19:23:27+00:00",
+   "via": null,
+   "feed": "jpost",
+   "categoria": "Imprensa especializada",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://www.jta.org/2026/12/25/ideas/im-a-jewish-teen-searching-for-a-synagogue-that-feels-like-home",
+   "fonte": "Jewish Telegraphic Agency",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-25T18:00:00+00:00",
+   "via": null,
+   "feed": "jta",
+   "categoria": "Imprensa especializada",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPS1NyYzlVOFN4N05jWEh3N0R4NTkybTZneXp6ZGtvTVRBTm9naWJKcmtIZjIzYVJreG5QanF0WnBTdFlHTW93dUpXZmpQWDdneER2XzI4Szl4TE9YempfV0FlcGFoNUxSZ1Fac21iWkxYNkRpWnZhbFNlcTlxRlUzSnJtYldoeG5YMFFwbHQwbW9YOUs5aTFsenVCMlVNdnNOTEhoNGw5WjNMZUpFM3NDc2E3YWVGTWd3ZHJwQ09ub3lmVEVqdHJsYWNvenNpTFg2enJzcE01ZHBuOW5JdTRfMg?oc=5",
+   "fonte": "Itón Gadol",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-25T17:28:27+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-es",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQUjBFYzJEUGdtc1lNNEhtTDF3c3ZEbDVETkd2Sy01UGVxY1FJbWhqT3VHcVZzU1VUTGpRYTVmYXRlOUVPaHViOW01ZDZXNEJXdXZOd0FCN2kzVFVNbjhKQ0VjN3Ztb2lTZ194VGVxWmVLTy1BdGVob2hxSU01YkRPSlg5Z29NdE8tUk9CQWJRMG1RWG9LMVlqdkFmeHduMGg2Qjd6MGlWRWVLdGZaUXM0Q2VBTF9aTEt6anpKNXNEeU5xWk82S3didmowTUNEbXlkYnJ0eFliLXE?oc=5",
+   "fonte": "JNS",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-25T17:07:58+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-es",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://www.algemeiner.com/2026/12/25/doj-closes-probe-into-ny-coffee-shop-chain-accused-of-discriminating-against-jewish-pro-israel-congressman/",
+   "fonte": "The Algemeiner",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-25T16:34:19+00:00",
+   "via": null,
+   "feed": "alge",
+   "categoria": "Imprensa especializada",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPaGFQdjJfcE9tZC1FbWZGOHZaMkxiZjY4VmxWVXU2X0U3RVBDT0NsdzZ4UzNwYmZfbk41NlJ0Q05EMHpQWEpQWUFYTGthYW9hMWZpZTB4Rl9fUXZsTExBSkI1bkZGSi1jU0pabF9YN3hzNXZxOTJvVDhEOXpGUkJ0bE82Ym14QTB2ckh3ZmJsemxSQnNhMVJaOVg5ZXFfMVRHeVHSAacBQVVfeXFMUERoMEhmVjA4UHZQVGxQWWZOdmpCVmMtR3ZjSHl0eG1OTWFJaUg3WlJiRGRFX0FsVXpBUUw2SzBEZzliN1pDXzlTZHFNQmtYYmlSWWkzMHZTVDFkWXFsVWM4aXk4djQyMDlYb1Rha2YtOTZ4cUt0TzZtdF9sanJKN1lNWHBnNDM2c1hINEJGcW1BMVZfb3JKNE9yS0lvaGRsSzB3aVRzUnc?oc=5",
+   "fonte": "The Times of Israël",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-25T15:25:48+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-fr",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQanBlNlpZTkhfWUtjUVZjTDZiajdIemFjNDFwVnNYNDBLVkFZSTJBY2N5aHZWWl83UDlEckRMSHgtTUNUR1djMk9Kd3NOLWFtX1ZPZ1RxbFhJenM2QlluSkt3d1JrZVlvYjh0eEktdFpoNmNQb25RWWZDT1NJdnh1OGtHVnQ0b1JiV0NOTTIzNWFZOHNZUVVla3FxTzJLSTJFWG9fMVBha192b1Jwb3RCWWJGSFoxdEphWVZGT01hYUlxbmxVT3pvUVpDb3NOUWx2enhwVUVVOXlZVmg1RFgyeUNOd3MyWTY5dEQ4?oc=5",
+   "fonte": "The Guardian",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-25T14:01:00+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-en",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
   {
    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQQ0tpNG9YTnl5ZEdITEdEcW9ZSGk1Sll0aDAxVnRDdDgtM29HeUpIMjU4Y2g1dzVpQlBhWlBOTW9Xams1Sk41Zzl6aEVhUHJzNnJKWktHU0otZjhZaG10MnJoUVFLQjRoRHJHNnZMTDgtOTAyLTdDekUzZTRBN2gwaDlwbTFMSW42U2QydXhhb0RZeWc1YXVMY2c0ME13OWhFRnljcENUaTRtN2dkWjZxWHlMTmh0LXppM3JMbnY0ejdQd084NjVlS1ZEbXZTNUZoUExlUGtIczI3SzQ?oc=5",
    "fonte": "Itón Gadol",
@@ -169,6 +239,16 @@
    "publicado_em": "2026-12-24T20:05:11+00:00",
    "via": null,
    "feed": "alge",
+   "categoria": "Imprensa especializada",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://forward.com/fast-forward/870345/justice-department-closes-probe-into-nyc-coffee-chain-accused-of-antisemitism/",
+   "fonte": "The Forward",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-24T19:40:19+00:00",
+   "via": null,
+   "feed": "fwd",
    "categoria": "Imprensa especializada",
    "tema": "Notícia sobre antissemitismo e temas correlatos"
   },
@@ -453,6 +533,16 @@
    "tema": "Notícia sobre antissemitismo e temas correlatos"
   },
   {
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONGRQUmhyVWctUFFmWU55c285LTAxUnNmY0c1T1FKWHBKMjByal9ZVUdvZDVFXy1nWllxOW1ISGJqOHpzMmUyZl93Vzd6VDlRUnFkWjJJX1JQOHhyR0M5LWlLQVp3T1F2Q2g4TnhxUzJDZEpua2VlbkZVOHBFbFdFWkNnd201Zw?oc=5",
+   "fonte": "The Spectator",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-22T05:00:00+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-en-leis",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5BSUozWjUtUlp0ZmlaVndaWnN0S3lVYUthczYtU2tnV0RJTnZNaTd4TGVBUm5JUVNKZGRZQ3lBX0REenpoTUVPSkc4YnBfUnFPME1rQTFHVjZ0YmRHVndnYWJiRXVjSEdOakNWYTF4amlTdlJDOGdROURB?oc=5",
    "fonte": "Intercultural Networks Group (ING)",
    "escopo": "br",
@@ -557,6 +647,16 @@
    "fonte": "Britannica",
    "escopo": "mundo",
    "publicado_em": "2026-12-18T08:00:00+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-en",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOX29tTlEwSGJWUFVSYzJ5OWttN3BwYUVVUnRWWm1kdXN5dGV6ajVvUkM1UmVaZjIwZ1pIUmNHQi1ta1dPQjNHaGZLLWVRdlBWNjljUFNyTDEyTlp4WWUtUVBYbS1vR0QxVzZzbEVCTWcwZm5PRnFwbGpaUURLa0RSVDdTWWFOanhmdEZJQy0xdDFYVWVseV9HeGdqc2JRRlpVOGM3RU80VVNkYXA4WEJkakF6aERvbzNCSm0yeFluSlA0eHM?oc=5",
+   "fonte": "PBS",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-18T00:20:15+00:00",
    "via": "Google Notícias",
    "feed": "radar-en",
    "categoria": "Radar por palavras-chave",
