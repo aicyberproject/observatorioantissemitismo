@@ -2,16 +2,46 @@
  "esquema": "instantaneo-diario/1",
  "dia": "2026-12-25",
  "semana_iso": "2026-S52",
- "atualizado_em": "2026-12-25T19:41:02+00:00",
+ "atualizado_em": "2026-12-25T23:50:07+00:00",
  "fontes_consultadas": 21,
  "fontes_com_falha": [
   "The Times of Israel: HTTPError",
   "Supremo Tribunal Federal: HTTPError"
  ],
- "total": 92,
- "no_brasil": 18,
- "no_mundo": 74,
+ "total": 99,
+ "no_brasil": 22,
+ "no_mundo": 77,
  "itens": [
+  {
+   "link": "https://www.algemeiner.com/2026/12/25/canada-refuses-to-extradite-hassan-diab-france-and-the-jewish-community-want-answers-on-synagogue-attack/",
+   "fonte": "The Algemeiner",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-25T23:20:17+00:00",
+   "via": null,
+   "feed": "alge",
+   "categoria": "Imprensa especializada",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMHhJaWRtZ1VPN1FBZ2laNHpucVUtdF9ZLUtBNnpUSVpheV9US205alFuc1hCZ0RBak5oMnJMVi1FaVBPV3p1b2VacUZ2NjJYUnZ1QmhTY3d4X3V3SVdnbUJTUzUxdXVQLUNTVzU5U1FOSmEwZl9iREdCZWtxeGxfU2dIYm96THBGWnpVd3d1dTZfMng3WHltaG55RHY3dmRVRUE?oc=5",
+   "fonte": "Aurora Israel",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-25T20:46:33+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-es",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQdV9RVU5DTnZhV0I0c0dJeEtxVUtZaGkzeWg1TFctelc0WFBobUpnYmtyT25sTVp4UUdnbGJIaWtfTmlFMkYyanhqY21WOWI1Z0pERDE0S0FrajM2WmRaczR0a3hrRG11WDNmQS12Z08zVHowSzFLZlNmR3RLYUU5N3NGOHNmTUtNMGZ0c2NwZi1McmxzbXh0VTVaWlc2QndEQjluT3doMGczSGpRdXhfS1pLRll6OWNBRnh2Rm1SYWhKN2VBLXBzNnF2NURwdUdDRTVqaQ?oc=5",
+   "fonte": "Itón Gadol",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-25T20:02:37+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-es",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
   {
    "link": "https://www.jpost.com/diaspora/article-919286",
    "fonte": "The Jerusalem Post — Diaspora",
@@ -773,6 +803,16 @@
    "tema": "Notícia sobre antissemitismo e temas correlatos"
   },
   {
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOOEViZE83RGRqMjhZa2c0eFZrMVd2Y2VBcS1nWURVZzV0UlpzYW1yLWhOMllwNXhWbkdsckVSVzZpRXc1V0RFZnJoTUkzdE5ZaHExTzhnY1BEZjlHV2xLQnhwaFI0ZnJ0anM0RUt3NFVzN2JFQW8zUDJucVBMSDRFOFF2ZHR6MGY5NVRwMEp1UnVEZEJiRnpzeFVYczZsZ3RDdXFGbkpqZllhbkk2V3liR2R0S2J1UQ?oc=5",
+   "fonte": "Metrópoles",
+   "escopo": "br",
+   "publicado_em": "2026-12-10T08:00:00+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-br-justica",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRzBlQU1GSkwyMldRT1d3LTdIckpQZjdENmpnT0E1WXZXX2tlWmt1dWhXN2U4X1B1b3ZtUTVkakZ1LTE2Z0hhUWF1NE5UeXBrM212RzEzQ3RQbkl0MHQ5Vm5jYjdKdlRWeXVNQUdzVmlhZkVRSHVWNURQRU5OcW5zcVU2VzZURWFBUHhMT21sYjdOSkstbnZhX0JnVGhMaWQ0VnBYbWJ4X3p0elRaVk1iM21tQUQycGxGTWc0eFdR?oc=5",
    "fonte": "Comunica UFU",
    "escopo": "br",
@@ -929,6 +969,36 @@
    "publicado_em": "2026-09-18T07:00:00+00:00",
    "via": "Google Notícias",
    "feed": "radar-br-justica",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOeU1sd045UFVwUzd1aTh0ajE3RTZQVEQzdERkUGpramRyd0gtSndFRFNTWGdvWHczcmNSb0QtaHoxSzVRaHRGOUhHS3duSU1yOFJFVkJhOGlNcm9HbkhHY1oxMlB1YzRwckNWTzRKS2JjeGx1Qkdtc2NJbGRZNW40MzBTWWRYbWItNlpCWVoxcDBoalJ5SkZXRmVWLVNJVzJjamdUandVMVRpR3N0eng2VTViREMxQ2hhbHQtT2ZtbGdKMktITHpreG5TTlJjZ2FLQ08wY0lEWkMzZGo5eUg1WWZ4OVEtWVo5bFV4V2RZVQ?oc=5",
+   "fonte": "MPPB",
+   "escopo": "br",
+   "publicado_em": "2026-07-16T07:00:00+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-br-racismo",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQcW5QVjRDamE5YnNfTXYycTBhQUFJeHBiQ3FTekxpYnRXNXFWWGhQZEE2bDdSVEpMME40ZThJSm9sNlF2eVZZY0lQQThlTlZzZ1Nub0hvZmlXOEZvMWpua0MxenBueE1hVnU0eEREdUxGNmlJRVk3cFFGWHM1VDFob0taYms1Z3p5ZW50dzlSdUtvQTJvQ00wWE52RkU3OFU4UFlmeG9TQXZNakRWc3VmdVVjMkg5Rmoxb2dmMjVOVW0zSGFiUzhjLVFTbkc4MWVnSk1zbEYtQV9HYXRwenZDLXB2RzE?oc=5",
+   "fonte": "www.gov.br",
+   "escopo": "br",
+   "publicado_em": "2026-07-02T07:00:00+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-br-racismo",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPQ1VPLVJremxsMERrRDZDLVMyeHVyaXVPVUtleEEwbEZtMjdSTF9nS3lXak8xUlk2Z0JGeUlSWmxYT1QtSWtYek1kSngzUWd3eFFpZ1N1M1plaDF1emRHNE00TkUxV05zS20xOWJRMzlRc3I0LTZpc0tlc2dnaGxMMkI0Zkk3eWQ1TFFwYzk3cDV5NFowSF93UXQxN1JKcGhlSzYzWHNlNWkxNGFxU0N2elcwbDJmQmFSSl90ek9qaHlJM1df?oc=5",
+   "fonte": "Portal da Câmara dos Deputados",
+   "escopo": "br",
+   "publicado_em": "2026-06-12T07:00:00+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-br-racismo",
    "categoria": "Radar por palavras-chave",
    "tema": "Notícia sobre antissemitismo e temas correlatos"
   }
