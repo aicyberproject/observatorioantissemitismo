@@ -2,16 +2,26 @@
  "esquema": "instantaneo-diario/1",
  "dia": "2026-12-26",
  "semana_iso": "2026-S52",
- "atualizado_em": "2026-12-26T18:43:46+00:00",
+ "atualizado_em": "2026-12-26T23:30:11+00:00",
  "fontes_consultadas": 21,
  "fontes_com_falha": [
   "The Times of Israel: HTTPError",
   "Supremo Tribunal Federal: HTTPError"
  ],
- "total": 91,
- "no_brasil": 18,
- "no_mundo": 73,
+ "total": 98,
+ "no_brasil": 23,
+ "no_mundo": 75,
  "itens": [
+  {
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1fbWtDZXhONGZnT0FlNkRPUDZaa0dWUFh1SXdUTUlZREQxd1AyVjVZb3VkZE9wb0RGU1hjUG5JOEdVWEFYUWZHWmdSeUpCRG54NFkxQmprMA?oc=5",
+   "fonte": "The Jerusalem Post",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-26T21:36:01+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-en",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
   {
    "link": "https://www.jpost.com/diaspora/article-919313",
    "fonte": "The Jerusalem Post — Diaspora",
@@ -20,6 +30,16 @@
    "via": null,
    "feed": "jpost",
    "categoria": "Imprensa especializada",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVUNDa1pEX3VtSXVwOEF1dElVcllkUnZUdE9JQjg0ZWpKdkNFVzdDa0d1b0Z4dnF0TzBaLWlMUEZwTXlwNlVPS2dmVWRheEtPWDJhMzdhSDQ5X0hjM25Sb1dCeGhUNTRpem1xZXpBWDZsd2VHS2hHOWlyUnlqRzc0anRfdTdVd1FWNVFaeFFvN2dCSk9q?oc=5",
+   "fonte": "The Highland County Press",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-26T17:32:03+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-en",
+   "categoria": "Radar por palavras-chave",
    "tema": "Notícia sobre antissemitismo e temas correlatos"
   },
   {
@@ -753,6 +773,16 @@
    "tema": "Notícia sobre antissemitismo e temas correlatos"
   },
   {
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQYUZUMF9ZcEljNTdiOGVzRmhwS2VpbzRydl9ub2x2VmRFUjlBaHNZZ2ZBRHRoRVN4bUNqVHcwUXZfTC1nU3FCNkdjeTNIVUZNd0J2ZkQ4WmFxb0NZNlBqVkR2QWlSb0FGMmE3blpjT0VwdF94dFRlNFJSS3Z6TjhQZnZVOTBmbXBtaHBvTmhYUTJveEx6ZDViczdPVnA0UTRsMUQ0ZFBzX25wcXZ5TlVXandNV1JXdzNvcTJYd1Q3UzVIRFJXRlVmdzlOYmRvalNMRUJ1b0IyQjlGdktnZ3lWbGNyQQ?oc=5",
+   "fonte": "Mangue Jornalismo",
+   "escopo": "br",
+   "publicado_em": "2026-12-11T08:00:00+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-br-racismo",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQTU14X2FKM3RjODluaUJseGMzRjdkUXIzMWxDYS1Od0FNU1BrazNoQW5KQ3FGT0ktcDN2VWY4c25GcWhzRTdoQURwZGdTTzJHU2k0SVpCaGxRWi1NV3VRSHhMNUFkWkhoREYxRVIzZ3lmQ2pKNHcwY0h6b0NaazFOem1Ia3hYQW_SAYwBQVVfeXFMT05yczZpYU5walVqRl9jRDJ3UC1pNUhJdnNEWkFtSHJPa1k4VEE1OXEtRVM5MFhfOXkxamxTV2xXQ3YyLXdneWNyY1RBQ3dibHdmNFk1QjF3c2Y2VVFGRmx6bkdTOGNsYmNsZ3BjN3pIbll1OGRfSjlIZGJmekxGRUQxYXZWeGotdW9QNFE?oc=5",
    "fonte": "Jacobin Revista",
    "escopo": "mundo",
@@ -843,6 +873,26 @@
    "tema": "Notícia sobre antissemitismo e temas correlatos"
   },
   {
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPN1NDQ21UU2hjNUhsT3ZlSGRpbFNwZk8yd05TZlRvcEg0STFPbWNTemVad20xWm1HcW1Hc0lfazZmM0llWHExVXZWZWh3TE1xUFVrMVZrdy12MkUxQmtVYmRoZTR6cEo5RHAxWUJxTmhTNm1aUU83Q0w2ZHo2ZEVBZU9uaDUxczE1bjBlUUpzZGU5VVVCSXY0MG9UZzlPQ1pnWVFZaVh1Zk54eFZfaDViZFNOTHZ1ZHcxaUdqaWZ3SjBLRUNYYjRhRjBrYnJmSm8z?oc=5",
+   "fonte": "Prefeitura Municipal Alvorada",
+   "escopo": "br",
+   "publicado_em": "2026-11-18T08:00:00+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-br-racismo",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONnc2Vk1jaTlMcVhkOXFheWtjMjBtRHoybnF0VkNWNFc3Ty1WVDFPcDh2LXZDU2Fpbnc1UngzOW5RRmZCY2xmTU5Ec0FzWVFqcnY4aWZnRW9BVWlvSE5yU0RHTVFUbWdtSmJhSHZGTEJ6TC1RbmxoWW1XVlZjMXIyM1RnNVVMNUlaSUFrc0xCOFU1a05fMnkyWTJCaGtiM0xnUHZyTHB3?oc=5",
+   "fonte": "Midiamax",
+   "escopo": "br",
+   "publicado_em": "2026-11-18T08:00:00+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-br-justica",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
    "link": "https://standwithus.com/news/webinar-recording-building-jewish-educator-networks-across-the-country/",
    "fonte": "StandWithUs",
    "escopo": "mundo",
@@ -870,6 +920,26 @@
    "via": null,
    "feed": "swu",
    "categoria": "Observatórios e entidades",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUm1xeGwxRnJSbE9ybFB2TlV5aWR4ZXdKeElaMWU0d0gwYVlJai1qLVZIb1hsa1RvX1MyQmVDdzdMWEFJVjNJRzNPcEFZM2FZWFhhZXFxTi1fU2dSVHYxTkJ1MVlLdC1Rb3pTNEVPNjV3MU1wa25LN3ZhV1FxLWJ4Q3BieVl3dlE0RERuWnJuczQ5eXVNaF9CWVY2S1Q2eVUyeThlWFNOOE82bzQ?oc=5",
+   "fonte": "Agência Brasília",
+   "escopo": "br",
+   "publicado_em": "2026-11-06T08:00:00+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-br-racismo",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxObVpVQ1VhNjRzREpyMklZOEVHa0Z6cEVYNEs4UHRoLUdqVTFWVzVWbllPeUQzWm1FaHJpaXRScEVvZ2VPaFhpeThSb0daT190bVZ2cENKcFpXVjZ2dGJjY3hGeXoyMjYyQlRRS1o2Qkh5RThGWFZvOUpLVE1PZFNoYTZ3OGg4VFlWMHdZY1FEaDFUOUNkYlpZckczOW13dko4T0xPYmtDanMzaWx3WHlja2tKdy1ScDJxLUdPNng3cFZpX0YwdUNr?oc=5",
+   "fonte": "Prefeitura de Palmas",
+   "escopo": "br",
+   "publicado_em": "2026-10-15T07:00:00+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-br-racismo",
+   "categoria": "Radar por palavras-chave",
    "tema": "Notícia sobre antissemitismo e temas correlatos"
   },
   {
