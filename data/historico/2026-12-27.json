@@ -2,16 +2,26 @@
  "esquema": "instantaneo-diario/1",
  "dia": "2026-12-27",
  "semana_iso": "2026-S52",
- "atualizado_em": "2026-12-27T18:46:48+00:00",
+ "atualizado_em": "2026-12-27T23:39:05+00:00",
  "fontes_consultadas": 21,
  "fontes_com_falha": [
   "The Times of Israel: HTTPError",
   "Supremo Tribunal Federal: HTTPError"
  ],
- "total": 95,
- "no_brasil": 19,
- "no_mundo": 76,
+ "total": 98,
+ "no_brasil": 20,
+ "no_mundo": 78,
  "itens": [
+  {
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQOWlVT2NDXzgySEVwUUFwajF0RjZRaTdIZUtXdlk4ZHhhcmtGSUUxUnhWMklOYzF1NEZTOUYwcDF1TGRJemtCMmxraDJfbUdiN1lKcEsxUnlzS2M1b0Jyb1gtWUlFSWcxSEtSbWJWTXZxa1g2YXdOblg0cDI5X0MwNWpxa2JBZ2didzRSWENWRnp2ZW8?oc=5",
+   "fonte": "Tribune Juive",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-27T20:26:47+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-fr",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
   {
    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPWDBoOGUyaF82WVlkTWgtMVJuTXM4ZWJLaGZQZ3RrNTVTbmQxOEZZekxic2R6SmM3RkROZmtPRExYTUZkTTJkU3FiT2ZraV80Nm80ZHQ0QlBsYnpMZ2dnQU1zT3MyTDc5OFdScXhLSk9LTl9hUk5BVDFrRklFVTRBLVZGdWgzS25pLUhhWEdlYnUwR0NLaXEydGo0eVg5QWZGZzhFdV9KZkk4OFVXckR0X0x6SXlnM28wSERr?oc=5",
    "fonte": "JNS",
@@ -90,6 +100,16 @@
    "via": null,
    "feed": "jpost",
    "categoria": "Imprensa especializada",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxObUk0RUctYk83d0VjX3ctZUtqRTdOdW1rWmRMWXNia1VTXzRVU0lZZVhGSWdZcjBEZnYxRjZoNHF2WV8tU2JIUFAzX2dObHFmOW5iaHV3ckJWVnZpWGZiNU5SbWMxOXJpRENxbmszb0pOSmp3SHRHNDU1UEV1dHh5MERMOFpCWTl4MzBNcmlnMUtsLUhSU3paaGd2YUVNY0I0ZGN4Z0hQUDFJcFRZaEluRXJ2YWFfS2tkaVhpRVN6MUlNdEk5aDR5OVhHa0doVkVzYTFIa0ZFSGVjMzQ?oc=5",
+   "fonte": "Combat Antisemitism Movement",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-27T14:22:15+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-en",
+   "categoria": "Radar por palavras-chave",
    "tema": "Notícia sobre antissemitismo e temas correlatos"
   },
   {
@@ -657,6 +677,16 @@
    "fonte": "Secretaria da Educação do Estado de SP",
    "escopo": "br",
    "publicado_em": "2026-12-20T23:24:32+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-br",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1kZUpRQXRpa3Raa3BSR1dtdkYxRVltYUxnWk9HNkh2aHFKT05vWUpLRzByVmJ4bnEtSXlwWS1vOElRb2RmcS1wSS1uZ0kzcVR4NFNYS3BXbnpZMjJLMEZoY1U1UjJTVTdPT09DQzg3NmZSVnM2RXRfeg?oc=5",
+   "fonte": "Intercultural Networks Group (ING)",
+   "escopo": "br",
+   "publicado_em": "2026-12-20T16:41:42+00:00",
    "via": "Google Notícias",
    "feed": "radar-br",
    "categoria": "Radar por palavras-chave",
