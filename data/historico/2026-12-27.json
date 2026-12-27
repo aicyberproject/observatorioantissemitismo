@@ -2,16 +2,106 @@
  "esquema": "instantaneo-diario/1",
  "dia": "2026-12-27",
  "semana_iso": "2026-S52",
- "atualizado_em": "2026-12-27T12:58:25+00:00",
+ "atualizado_em": "2026-12-27T18:46:48+00:00",
  "fontes_consultadas": 21,
  "fontes_com_falha": [
   "The Times of Israel: HTTPError",
   "Supremo Tribunal Federal: HTTPError"
  ],
- "total": 86,
- "no_brasil": 18,
- "no_mundo": 68,
+ "total": 95,
+ "no_brasil": 19,
+ "no_mundo": 76,
  "itens": [
+  {
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPWDBoOGUyaF82WVlkTWgtMVJuTXM4ZWJLaGZQZ3RrNTVTbmQxOEZZekxic2R6SmM3RkROZmtPRExYTUZkTTJkU3FiT2ZraV80Nm80ZHQ0QlBsYnpMZ2dnQU1zT3MyTDc5OFdScXhLSk9LTl9hUk5BVDFrRklFVTRBLVZGdWgzS25pLUhhWEdlYnUwR0NLaXEydGo0eVg5QWZGZzhFdV9KZkk4OFVXckR0X0x6SXlnM28wSERr?oc=5",
+   "fonte": "JNS",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-27T18:30:36+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-es",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://www.jpost.com/diaspora/antisemitism/article-919521",
+   "fonte": "The Jerusalem Post — Diaspora",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-27T18:23:06+00:00",
+   "via": null,
+   "feed": "jpost",
+   "categoria": "Imprensa especializada",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://forward.com/opinion/870630/israel-riots-chabad-political-messianic-nationalism/",
+   "fonte": "The Forward",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-27T17:54:40+00:00",
+   "via": null,
+   "feed": "fwd",
+   "categoria": "Imprensa especializada",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNOHBRbUoyUHN6TjdaakN0VDZ2SkEtMUFtMHFjcVJLWkdzMEVQMDB6QUpTUUNQTTFqbzRSY015eUtqRkZQTl9RaktCdWpKeGZkaXloOWlWX19lVnJFRmRHOERFOThmNVBEQllhWWUzTUJoa2d6SW15UzBiMF96MEJITnh6cEpsclZrQWdXVzFWU0RlOHdWMzhGSmZxNF9CZ0VZZHFLQ0FEbVRIQmxDdFB5S0NqUzJ4UVdSS2ZySkZGbXlFUQ?oc=5",
+   "fonte": "Jewish Insider",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-27T17:01:59+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-en",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA1eERlRE5tN0NxWW9ndnU3NlltZE4zaWxtR09INGFyWFhZMHBTVVdBbWV1VEpEOEVwejNLWUY0SnhqVjBDeFBZN19vcVNpT3B1NXZ6dTBVWUk?oc=5",
+   "fonte": "The Jerusalem Post",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-27T16:54:26+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-en-leis",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1PdjF6MUxUR2xwNkMyaWdFbWJ2dkppS2ttT19ZakduTllNMjhyVXc5bVNoNXRwMHdlOTBoQndsZzl2NDlNZ09lS3dVNlFNeGxrQy1XUElOekFDUkpsV3p3UG1LdkZFdzlHOHdHNWJlX2JsaVJjVzVNbnNrOA?oc=5",
+   "fonte": "The Jerusalem Post",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-27T15:37:20+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-en",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORVE3T0VJYk9QakYzc183dEhUSlAzYU9neWFheWUtRUVNYVlncm9kdnM4UmwtWkZwbzNNdXhDWEJELTB6dUY5NG5aaGtXSlo0OW9aT1gtdEFxdVB3UmNjTDUzRk1kYnl4SFJ5emMzUF9TMmphWEFOVUIydDM2RGR2VjhJTmhaelBPaXAwSDFDV2lDZkRyTHNRTTZvNFNMdVI2RXUxRkxoT1d1bmxJdHpmTVJ0bjZfemc?oc=5",
+   "fonte": "MundoBA",
+   "escopo": "br",
+   "publicado_em": "2026-12-27T15:30:00+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-br",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://www.jpost.com/diaspora/article-919506",
+   "fonte": "The Jerusalem Post — Diaspora",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-27T15:26:42+00:00",
+   "via": null,
+   "feed": "jpost",
+   "categoria": "Imprensa especializada",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://combatantisemitism.org/cam-news/the-rebirth-of-the-west-cams-its-my-christmas-music-video-gets-nearly-25-million-views-in-under-a-week/",
+   "fonte": "Combat Antisemitism Movement",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-27T14:00:00+00:00",
+   "via": null,
+   "feed": "cam",
+   "categoria": "Observatórios e entidades",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
   {
    "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNaDZfTkViZENOLUVxU1R3YW5VNVlLLVRWNzVwNURaM3VuQjhsa0VZMDVPcjR1T2ZjTW5hMmdTOEJYUlFKSURmYld2REtudWpFRVNUNnFZSHBrMFZkSUROc3dWYXdXdjY5eWJRZVNCRWZVRXNCVmZDbTR3aGZYM3QwMEg5TXB2WGt0bTd5MUp0NkdKbG5BOFpBdGxxRDhOV0djcl9Nc1c0V2hVdmdEbDN3MFdyYktSVUp2bjlmZHI1LWkyVTBpVkE5NWU2amhYUlVTTWFUR0oydHJpWDNQTklaYXhiZXkzQl82QUE?oc=5",
    "fonte": "itongadol.com",
