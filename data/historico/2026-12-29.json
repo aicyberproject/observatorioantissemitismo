@@ -2,16 +2,76 @@
  "esquema": "instantaneo-diario/1",
  "dia": "2026-12-29",
  "semana_iso": "2026-S53",
- "atualizado_em": "2026-12-29T17:50:29+00:00",
+ "atualizado_em": "2026-12-29T23:22:36+00:00",
  "fontes_consultadas": 21,
  "fontes_com_falha": [
   "The Times of Israel: HTTPError",
   "Supremo Tribunal Federal: HTTPError"
  ],
- "total": 95,
- "no_brasil": 20,
- "no_mundo": 75,
+ "total": 102,
+ "no_brasil": 21,
+ "no_mundo": 81,
  "itens": [
+  {
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPS1h5MlBmLUVvaWd3NUVESDMxdmdqYjR1U2Z0VF80SlY0c3UzRXpBX2FiY2VNY1N6OHJhdU80dlhad1ZCQ2J6YUxmS0NmOHJuRV9aZDdOc0Z5WC1DS1BndktBT1o2WXBSc0Ftakd3cnk3eE9jR2ZZMWlvSlpidWM5VzF5QVZLVWFEU2Y0RlcyY1ZpNjJKQk9VTkNmZDYtSktfdjFsWTBHMWlvd1lSUTM4YkpqMXRsQQ?oc=5",
+   "fonte": "JNS",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-29T20:54:14+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-en",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOYm1URFFuX0pORm9pZ2ZLd3ZocGgzVmtTYnBJbEtUdW80UXlYV3pVZkViQ3lZbmhQS0QyZVNnOUpjLWQ0Y0ZMYXlScXV2NHh4b0wtNHRwNzRvSHphZGJ4Z3Bkcno1YlA4T3UtSl9oMW1aQkNNazRUUEpKTzAxMFNwMnhQUm96UC0zQnctaExBUEt6cWpZSDZoSm96MVpGQVhGVzdiTE1sU0wybnJDVW1uTXZWVlI?oc=5",
+   "fonte": "JNS",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-29T19:29:28+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-en-leis",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://www.jpost.com/diaspora/antisemitism/article-919737",
+   "fonte": "The Jerusalem Post — Diaspora",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-29T19:11:59+00:00",
+   "via": null,
+   "feed": "jpost",
+   "categoria": "Imprensa especializada",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://www.algemeiner.com/2026/12/29/polands-0-strategy-against-antisemitism/",
+   "fonte": "The Algemeiner",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-29T18:13:48+00:00",
+   "via": null,
+   "feed": "alge",
+   "categoria": "Imprensa especializada",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://www.jpost.com/diaspora/antisemitism/article-919730",
+   "fonte": "The Jerusalem Post — Diaspora",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-29T18:04:04+00:00",
+   "via": null,
+   "feed": "jpost",
+   "categoria": "Imprensa especializada",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPN01pcDF2ME8xS1BJM1U2S1VlZGc0bUNDVXItbTRtd3hoSGlrY3VVUW52bjhNMEYwUzFWdWRpWXViYl8zVjFzVW5kTGh6X2RoZXFVbVBXODZVei10ZGVEUGdpUGpaNXlxVFFUbGdfZ1ZtRmt5UEcxU2luYktFal9obXltbTVhLVBXbDljOWJXcFZUbWRVT1A0Sm84ZGU3UE9xZE1oTUg4aG9ROVXSAbABQVVfeXFMT21jNmlSc2FsMVBoOVJoVEw3NVk1VXZMeEl2by03WThPZ3Q1T19FWVNvem9CbE5fVURyRVVyVm1qUnZHUUtJMTBtUkFqLWZSRmRDdmtoeXlNVUM0YW11bko1dGs1SkE0c1FLeHlQcFc3X044LWZoSmtQSFhnbE1pc0FCQkREckg0a1MtaFNFSXpOVUlTSmNHM2lVNzE1Q3NmVVhBWVA2dTZtWHdRbTNtR3I?oc=5",
+   "fonte": "The Times of Israël",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-29T17:57:00+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-fr",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
   {
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMjM1LWstRmRPM0RDZFFHengwVEtnSzVaYV9ldW5KdVlhV3pDd1hYc040aXg1eVl5d1dlclRkZmUzR1RBdGN5UExWV0FIV2pEaE9IajdDc3Q2MUgtLWg4YnhieWFLRkFELWZNZ2N0dWNNNVRGXzhqVk1BS01jeDRxeHV1QWc5UkppaWRBZWJVMno5N0M3RGc?oc=5",
    "fonte": "Aurora Israel",
@@ -660,6 +720,16 @@
    "via": null,
    "feed": "cam",
    "categoria": "Observatórios e entidades",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTkw5QXVEZWxyOU9IWS1yeVp6MkNXWnZQUlNqcjBxR2p2ZWdRQnlIX3JNQ2VDNjljX1lKbHJEZkVTZ0JTVC1PbkxfY3Q5dUh1QzA5SXFVbk5ZY1QzTjNwc3dORUZOeUk4X3BMSjJPdXd6S2lmNkFfbTZqZlpNTHhaZUVMd3BuTWJnd0d6VzV6VFhXSEdhN3NVRjNNR1l6VmM?oc=5",
+   "fonte": "Secretaria da Educação do Estado de SP",
+   "escopo": "br",
+   "publicado_em": "2026-12-20T23:24:32+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-br",
+   "categoria": "Radar por palavras-chave",
    "tema": "Notícia sobre antissemitismo e temas correlatos"
   },
   {
