@@ -2,16 +2,26 @@
  "esquema": "instantaneo-diario/1",
  "dia": "2026-12-29",
  "semana_iso": "2026-S53",
- "atualizado_em": "2026-12-29T01:42:31+00:00",
+ "atualizado_em": "2026-12-29T09:21:29+00:00",
  "fontes_consultadas": 21,
  "fontes_com_falha": [
   "The Times of Israel: HTTPError",
   "Supremo Tribunal Federal: HTTPError"
  ],
- "total": 70,
- "no_brasil": 18,
- "no_mundo": 52,
+ "total": 75,
+ "no_brasil": 19,
+ "no_mundo": 56,
  "itens": [
+  {
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1qQUxjUktfTU5zSlNjTGh0MXItLVlhMWZMTXcxR2plMXRBNUhtcFZzRGJKZDk3VjV5RHFkS2lvNmJ2eWNRQ1Nld1JfbFZwWmpGQUl5eFRIMUhoNm5uTUhvS3lwa1Z4a1B6MklBeGZ0NVJZSDBqcXRrdQ?oc=5",
+   "fonte": "Aish.com",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-29T08:43:54+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-en",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
   {
    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNWkU4VVJRVnptVk9EYkxtanVKTHlZYV9URXFmVmVtNU9CVzZyWFJTRXFEUXJqYWpMaldiT0ZVVXJIdHA1elRnVDJ0d0ZZTzFUQmJXUjJFOVNvaXJ4NHJJNXRtWDdMRUZSOEVuZDJUWG1Mem03cVB0UzVHQlYzVWl4SEtJVmtTa2FPaWxtWXQ5UDdnTkQ4LTFJQXFzMW9peXZWZUtBMmtmdHVoRTBQVGI5WXhITEI2UjFoeUR6b01VWXBvZHFiTTcxTm9iV2ZDdWYwbjdCNHFR?oc=5",
    "fonte": "VEJA",
@@ -133,6 +143,16 @@
    "tema": "Notícia sobre antissemitismo e temas correlatos"
   },
   {
+   "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNeEVLQ0V5TWlHZjF3NGo1RVBPUjFjU0Y1dUo0a2I1WVVQWUdIclZHeXN3N3VGTHBfVFZmbWNBalQ3NG9xbUdUNjdVWHE0V21FbEx1aXkta3dydXhFdUduWUNPUGc5NXJrQnBGMV9IejFoTFpORDFkelFZRlFPSzI3NWlIaTM3RklmUFhQWG0wdU8zN1hReWhyZ0tRamFncnhibF92MWxER2xKVVhvWFc2M1pJMURiWi1yeVJuU2NwY0s1bDRpRVdXdFdPRndCZ3hIUmtnRTlNSVlvdEdiUm9xLUNOWnlZRmVGdmFJUl9aRjZ5NTZ0NXhvamRObkNLSWNnbmU5YzVPR3UxUVQ0NFU0M29RMEs?oc=5",
+   "fonte": "Itón Gadol",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-28T15:17:07+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-es",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
    "link": "https://www.jta.org/2026/12/28/united-states/as-jewish-teens-weigh-college-options-their-parents-worry-about-antisemitism",
    "fonte": "Jewish Telegraphic Agency",
    "escopo": "mundo",
@@ -149,6 +169,16 @@
    "publicado_em": "2026-12-28T13:16:05+00:00",
    "via": "Google Notícias",
    "feed": "radar-es",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPM2FOTFBEZTliTmNJeE4wU0pYNVBWRlI4WTY2SThqWG1CMVZHRkZWM1J4T0ZvV3pYYkpvUW16N01nS1FTQ3VIamZYS2J1N3RCVjgwV2tMN1B2ZExiN3Q3SEFBX2UzR3N6WDZDbUdwc0lBazlkanJJUDBqb09lY1FfX0pYeExRWThCeUM1YTVVQ0FrMnJwS3loWGc1UU9SVktENVdtZV9iMEotanN6dzl4VzZtQmUzYTRSY09Ha1o2ODRHSW4walNMRmdYOTZadE9VUHdER016VkZJcWFRYXV5Zk5OX25wSzJBUDdlNkRBTlhKTmxDOGxaeDFra3lfcWVQMjA3N0t1MA?oc=5",
+   "fonte": "i24NEWS",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-28T12:24:18+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-fr",
    "categoria": "Radar por palavras-chave",
    "tema": "Notícia sobre antissemitismo e temas correlatos"
   },
@@ -603,6 +633,16 @@
    "tema": "Notícia sobre antissemitismo e temas correlatos"
   },
   {
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQR1F5WkZoU3RsSjBjZDNOSXZLQlMyWUtaQW5qRTlsMFpneDA1b2pVWkI4aV81ejZxS1Y3ckNmbTNUcXBhNm53d0ZGMUQ0aHpnd3FjYjJfaThuMXJzUGdOeFY1dUZYM3Nlbi1sYm1aWFM2aVFTS19yUHJJSEhGYVFZS0J1ZVlLU3RFYWF4dHQ0QlhYa3JWbWdCQm91bkpsdjQ?oc=5",
+   "fonte": "CAIR California",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-04T08:00:00+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-en-leis",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
    "link": "https://fathomjournal.org/a-cage-goes-in-search-of-a-bird-the-a-priori-of-antisemitism/",
    "fonte": "Fathom Journal",
    "escopo": "mundo",
@@ -629,6 +669,16 @@
    "publicado_em": "2026-11-19T08:00:00+00:00",
    "via": "Google Notícias",
    "feed": "radar-br-racismo",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONnc2Vk1jaTlMcVhkOXFheWtjMjBtRHoybnF0VkNWNFc3Ty1WVDFPcDh2LXZDU2Fpbnc1UngzOW5RRmZCY2xmTU5Ec0FzWVFqcnY4aWZnRW9BVWlvSE5yU0RHTVFUbWdtSmJhSHZGTEJ6TC1RbmxoWW1XVlZjMXIyM1RnNVVMNUlaSUFrc0xCOFU1a05fMnkyWTJCaGtiM0xnUHZyTHB3?oc=5",
+   "fonte": "Midiamax",
+   "escopo": "br",
+   "publicado_em": "2026-11-18T08:00:00+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-br-justica",
    "categoria": "Radar por palavras-chave",
    "tema": "Notícia sobre antissemitismo e temas correlatos"
   },
