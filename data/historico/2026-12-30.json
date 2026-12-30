@@ -2,16 +2,106 @@
  "esquema": "instantaneo-diario/1",
  "dia": "2026-12-30",
  "semana_iso": "2026-S53",
- "atualizado_em": "2026-12-30T05:54:29+00:00",
+ "atualizado_em": "2026-12-30T13:58:52+00:00",
  "fontes_consultadas": 21,
  "fontes_com_falha": [
   "The Times of Israel: HTTPError",
   "Supremo Tribunal Federal: HTTPError"
  ],
- "total": 73,
- "no_brasil": 18,
- "no_mundo": 55,
+ "total": 87,
+ "no_brasil": 22,
+ "no_mundo": 65,
  "itens": [
+  {
+   "link": "https://www.jpost.com/diaspora/article-919817",
+   "fonte": "The Jerusalem Post — Diaspora",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-30T12:28:13+00:00",
+   "via": null,
+   "feed": "jpost",
+   "categoria": "Imprensa especializada",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRTBUc3d6MDZfYXdheUIxOXJVMHRwRnRlTnhENWhxQ1lPV052ZFA5Z2RaNlBnUXdrLVh3LUk0RE9uWTd3ZVhvd3RldzNCVEVTaThzVlpYR0xON3lEcS1Ma0huWl96ekZFWmMtSm1kbWlnTHRTUloxOWxMZ1JtMTBpbktxR3FHRWluWmR5YlJDQkdQNnB2U2lhcXB1WHhuYU8zSGxSSFJGQTMxaUNCcVI2LQ?oc=5",
+   "fonte": "La Prensa - Noticias de Nicaragua y el mundo",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-30T12:22:30+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-es",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://forward.com/news/871023/zohran-mamdani-anniversary-nyc-mayor-jews/",
+   "fonte": "The Forward",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-30T11:15:39+00:00",
+   "via": null,
+   "feed": "fwd",
+   "categoria": "Imprensa especializada",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObUhlb3NmSTM0eHZYUFN5WldkNUJ6TUlfeFVNRXQ5d0hKTC1Pa1RsWFNqa1pPSXlfOHNWRlpnMF9EdDN0bkZYcWNCUFg0THZXT0dyUm9FQkpLdXRGUkJ5TVhWZ0VpSE81cXIwMjB5cHozNXZqRlhieUkwd0lYMUYyektIV0xPSWxFdncwZEFFRkhHYy1EZUlVOXdhMjJLUW9iYXp2RGVOcjBHZHJwSWEzS0w5MUVZSGpfTHJDNjY4QjN0Zw?oc=5",
+   "fonte": "Tribune Juive",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-30T10:22:48+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-fr",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://www.jta.org/2026/12/30/united-states/8-fascinating-jewish-news-stories-from-2026-that-you-might-have-missed",
+   "fonte": "Jewish Telegraphic Agency",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-30T10:00:00+00:00",
+   "via": null,
+   "feed": "jta",
+   "categoria": "Imprensa especializada",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPMl9FbFJuYkQzdWZwaTN3dVBseGRjdG9iRm10NXdJWFdNNzNZZ1ZOa2FycktmZUlDS01FelJqT1pTRDBFMlhQVU9odklEZDBNak90ZzdpMUg2SV9nYVRrdVBNeFltVDZJOUQxLWViOUY4aDBpNEtkY2NBbEpuY3RMTlNkQjRXejY4d3djUWVnN21SQW9CUWxoT2NQeFN2VmNwbVp3Y3o1Mm41NUEwUUZMeWswRTlUMU90TXV2TkFLM2JGX2U5NlBBaktMOEtmeXpMcVFnU2xVRmc?oc=5",
+   "fonte": "L'Express",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-30T10:00:00+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-fr",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQQXpNeVVoemx6SzczWXJla2JqSVhSekVkellUX0lsb052QXl1dk9FR3dXdG9FZVdjbnp3VkRGYzJqSmhjMGxYNElqd2VYelpjSnQwWmhFVjNETnhvczVHRTB3NFVqem1DRnJKNXpKbW94WmU5ZFNWUlZIaE12d3gyV2RHX0VHdw?oc=5",
+   "fonte": "JNS",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-30T08:35:36+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-en",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOWlB4aS1uakh0RWgtaVI0N3FGSWF0Vkd4dFdJQThKc2E5ZXl5bnQtZUs1MW1uUFdlRkllcVAzemp0U0I4RmtZZUg4V0xfLWhRQUNiLTFrQnFwRTBLbjRWVkJ3M0xzOEVsV096OHI0SzgyUTNzekl1SXczdnpKdFlFdUlsb1ItYnhnNW54YkJic3FMcWVBTkdmQ3VLYl82NnZINTUwb1pZdFloaEZlckx3NVJmLTRXZ2R2dVFCQnB3MVJtN1NOcEpmZUtHaDJTS2dWVDAyTDlWX3hMcGc4VWtWakVJaENuYktFZXV6UDUwTWhiWjZhN09lSldqRUtYVGF5MjBRbg?oc=5",
+   "fonte": "Jornal Correio",
+   "escopo": "br",
+   "publicado_em": "2026-12-30T08:10:00+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-br-racismo",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTjJYUEFsSFNBYTVGNkJYZXlZdHlxanlERjBRbXpBZ3BMMk5TdHRaUTBNSnpaYmN3OUJPWDhiQy1lYWx1cGRJZ0F2VUlGeF9ONTVlQmJJcHpTdXVWQUtweHZFWTFGY2Q5RmZtY3VFWldfN2ttcnhoSWR3b2ZCUGtoYlFIcWprODAzUGxISzFrTkpNdDJXYVNlc2JBRTF4QmNyVFFmb3pneDZNb0pHUnJ4bA?oc=5",
+   "fonte": "Religion Unplugged",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-30T05:01:00+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-en",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
   {
    "link": "https://www.algemeiner.com/2026/12/29/immigration-israel-france-uk-surges-2026-amid-persistently-high-antisemitism/",
    "fonte": "The Algemeiner",
@@ -329,6 +419,16 @@
    "publicado_em": "2026-12-28T11:46:00+00:00",
    "via": "Google Notícias",
    "feed": "radar-fr",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTDBFZW4wcWl4UzB4Z0FtbU5fVDdfY1JxWTJyOHJWU2hsUGQyR3NvX3BTYlY1eEZIa2pPT29NSEU3UnVxQUM5bXFJVTBQN0x2Qzh0dUZLY3hkSXgtWlZ1T0pNWjZwR0NjQl9RVC1JdWlHek5FRVFlbEgzZXB2UzZJaVIzclAzd3BKTDQtVHlzYlpRNWR0QkNOeFo3V250Rkt4MGZVZVlRb0dNRjRZ?oc=5",
+   "fonte": "Jewish Insider",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-28T11:12:01+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-en-leis",
    "categoria": "Radar por palavras-chave",
    "tema": "Notícia sobre antissemitismo e temas correlatos"
   },
@@ -739,6 +839,46 @@
    "publicado_em": "2026-09-18T07:00:00+00:00",
    "via": "Google Notícias",
    "feed": "radar-br-justica",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOeU1sd045UFVwUzd1aTh0ajE3RTZQVEQzdERkUGpramRyd0gtSndFRFNTWGdvWHczcmNSb0QtaHoxSzVRaHRGOUhHS3duSU1yOFJFVkJhOGlNcm9HbkhHY1oxMlB1YzRwckNWTzRKS2JjeGx1Qkdtc2NJbGRZNW40MzBTWWRYbWItNlpCWVoxcDBoalJ5SkZXRmVWLVNJVzJjamdUandVMVRpR3N0eng2VTViREMxQ2hhbHQtT2ZtbGdKMktITHpreG5TTlJjZ2FLQ08wY0lEWkMzZGo5eUg1WWZ4OVEtWVo5bFV4V2RZVQ?oc=5",
+   "fonte": "MPPB",
+   "escopo": "br",
+   "publicado_em": "2026-07-16T07:00:00+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-br-racismo",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQcW5QVjRDamE5YnNfTXYycTBhQUFJeHBiQ3FTekxpYnRXNXFWWGhQZEE2bDdSVEpMME40ZThJSm9sNlF2eVZZY0lQQThlTlZzZ1Nub0hvZmlXOEZvMWpua0MxenBueE1hVnU0eEREdUxGNmlJRVk3cFFGWHM1VDFob0taYms1Z3p5ZW50dzlSdUtvQTJvQ00wWE52RkU3OFU4UFlmeG9TQXZNakRWc3VmdVVjMkg5Rmoxb2dmMjVOVW0zSGFiUzhjLVFTbkc4MWVnSk1zbEYtQV9HYXRwenZDLXB2RzE?oc=5",
+   "fonte": "www.gov.br",
+   "escopo": "br",
+   "publicado_em": "2026-07-02T07:00:00+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-br-racismo",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPQ1VPLVJremxsMERrRDZDLVMyeHVyaXVPVUtleEEwbEZtMjdSTF9nS3lXak8xUlk2Z0JGeUlSWmxYT1QtSWtYek1kSngzUWd3eFFpZ1N1M1plaDF1emRHNE00TkUxV05zS20xOWJRMzlRc3I0LTZpc0tlc2dnaGxMMkI0Zkk3eWQ1TFFwYzk3cDV5NFowSF93UXQxN1JKcGhlSzYzWHNlNWkxNGFxU0N2elcwbDJmQmFSSl90ek9qaHlJM1df?oc=5",
+   "fonte": "Portal da Câmara dos Deputados",
+   "escopo": "br",
+   "publicado_em": "2026-06-12T07:00:00+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-br-racismo",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8tbzAyVkk2X2FmZEt3ZURCUWhhVHQwMkFRdWhiTUg5d0hoNWlyM2U4VS1mNGNiMzRycWhVd0NycGV4UUxzLUh1OC1QY1d4R3BjZlBtdWNJT2VWS2k5VFZhZ25zRWtXRW80eHZVTlRfR0tGdjJp?oc=5",
+   "fonte": "Congresswoman Lois Frankel (.gov)",
+   "escopo": "mundo",
+   "publicado_em": "2026-06-11T07:00:00+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-en-leis",
    "categoria": "Radar por palavras-chave",
    "tema": "Notícia sobre antissemitismo e temas correlatos"
   }
