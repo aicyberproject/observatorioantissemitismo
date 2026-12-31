@@ -2,16 +2,46 @@
  "esquema": "instantaneo-diario/1",
  "dia": "2026-12-31",
  "semana_iso": "2026-S53",
- "atualizado_em": "2026-12-31T02:22:54+00:00",
+ "atualizado_em": "2026-12-31T12:05:01+00:00",
  "fontes_consultadas": 21,
  "fontes_com_falha": [
   "The Times of Israel: HTTPError",
   "Supremo Tribunal Federal: HTTPError"
  ],
- "total": 69,
- "no_brasil": 17,
- "no_mundo": 52,
+ "total": 76,
+ "no_brasil": 19,
+ "no_mundo": 57,
  "itens": [
+  {
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9vNEFOak1OWm4yc3hUVHFBVm5nNnM4THdZZjdTTHRGWUFqX1dRS2VlM3FrWFZwMW9PeVBRZGJ3enByRi1tdlFKdDRqVjRCempEMUJWajk3Skt1NDdUVllJ?oc=5",
+   "fonte": "Itón Gadol",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-31T12:01:46+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-es",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://forward.com/food/871248/shelby-kaufman-knish-video/",
+   "fonte": "The Forward",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-31T11:40:10+00:00",
+   "via": null,
+   "feed": "fwd",
+   "categoria": "Imprensa especializada",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObW56Mm5KQWhJY0RLNWhHbjBxdEgyT3FlUGNUMUpRNlVBbm9qaEVzMjFHVWpQOGxjSDRIM2ZfQTlGY2ZNdllHRWpTS0JaUEhvclE4clRGVTdDdWo4S2ZxX2VnSWMtTHR5OGFlaW02M3BQcjl4VWpjTU5OelVaeG44alg2bUZzU1Z1OV9OenFNWkZReDdwcHljbGFBZWRwY3BDLWRNUnB2dVhCZ9IBrwFBVV95cUxQaUtkOWF0X1pkeXBJemswdjdja0VxNE15MzZFZW9pazZBTTIwNkpCY3lISGdRTjBFTkl5aEdGT2RuYUItMldtbm1WbmtDZ2pwUTFrUThCRWlfNVBJakUtVVlIUXhsM3RlUVY1b0tSaGtRSmcwRkVCNHFVYmVUeml6VklPemxJdDFXanhMTDZ4dlJUbTNQV2dRRWRDbURYcDdHcTlSZWw4ZklldldZOWI0?oc=5",
+   "fonte": "Fox News",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-31T02:45:01+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-en",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
   {
    "link": "https://www.jta.org/2026/12/30/ny/new-york-jewish-leaders-reflect-on-a-year-of-mayor-mamdani",
    "fonte": "Jewish Telegraphic Agency",
@@ -223,6 +253,16 @@
    "tema": "Notícia sobre antissemitismo e temas correlatos"
   },
   {
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWk9abUR3VUNZWnR4Z18zS0N1QUhJNWV6b0ZCd2oyejFqb2JPeThZYWpDZzJqbklsVXJMVmV6UmxWMDRpN1o2dGFaWTZmWndtVG9taFFfamFsQmxjXzJQbjBXX1BXeFpQSXI5Q3c2RTBUOERDY3lHbkh6OEZjZ2U5T3N3RF9tSW1Hdnh1TFdTTFhiM18yNVE?oc=5",
+   "fonte": "Israel Hayom",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-30T07:22:40+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-en",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUkpmR0xWNHItMDIzWl9RSWozZlRpOWhqT1RKcHBXT01KV1NMcmlvUnZYWElZLThGQ0VnZDBUeWxpb1FZQXAyVTYycEpJM1MtMnB3SkV2SlBrT1dOeFBaWWtTRlBIRUZ6aTB6WjJ4N0dHbmY2cHQ4RnAwX3Y4aE5PNVVqM25KdnZjRjRIdy1aSk1oUQ?oc=5",
    "fonte": "Mundoclasico.com",
    "escopo": "mundo",
@@ -279,6 +319,16 @@
    "publicado_em": "2026-12-29T16:00:00+00:00",
    "via": "Google Notícias",
    "feed": "radar-fr",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPX2MydVpRR2RiczdyN0cxTUotZUcyVDhFZXl3QmFWWUQ3NnRpandlTVRTN0hWeVpkS0dCcUk4WVJzeGp3QzRDeXlxZ2ZHVE1nYUVXdG90WWx0U25JR3Vrc0FmNUlTZlFfaUJIV0F2VjlXQS1nZFRXLWItQmhKU0UyN3JpRFlWdEZLOWhiN2lHNzJxcmc1WHhDX1Z2SXVIdmxoTnBaUHU1amF1ZkY0c05Rc1lreWpKYVpyWVBfdnQzLTczSEpY?oc=5",
+   "fonte": "The Jewish Chronicle",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-29T15:20:34+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-en",
    "categoria": "Radar por palavras-chave",
    "tema": "Notícia sobre antissemitismo e temas correlatos"
   },
@@ -389,6 +439,16 @@
    "publicado_em": "2026-12-28T10:24:49+00:00",
    "via": "Google Notícias",
    "feed": "radar-fr",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNWkU4VVJRVnptVk9EYkxtanVKTHlZYV9URXFmVmVtNU9CVzZyWFJTRXFEUXJqYWpMaldiT0ZVVXJIdHA1elRnVDJ0d0ZZTzFUQmJXUjJFOVNvaXJ4NHJJNXRtWDdMRUZSOEVuZDJUWG1Mem03cVB0UzVHQlYzVWl4SEtJVmtTa2FPaWxtWXQ5UDdnTkQ4LTFJQXFzMW9peXZWZUtBMmtmdHVoRTBQVGI5WXhITEI2UjFoeUR6b01VWXBvZHFiTTcxTm9iV2ZDdWYwbjdCNHFR?oc=5",
+   "fonte": "VEJA",
+   "escopo": "br",
+   "publicado_em": "2026-12-28T08:00:00+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-br",
    "categoria": "Radar por palavras-chave",
    "tema": "Notícia sobre antissemitismo e temas correlatos"
   },
@@ -689,6 +749,16 @@
    "publicado_em": "2026-11-06T08:00:00+00:00",
    "via": "Google Notícias",
    "feed": "radar-br-racismo",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUi0wYVZYS3RGZzBwWjhNVDJibnZralBlR00tNlZreUo2a3N6NVhCRnlWYVNGMmNVZVdNZVN6WmUxckg4czRpNGlCOUFDb1ltRTNQMjBNR3oxYXR1a2d1WXJfZExPajEzOFpjbS12VThwYzRSTU5OWWZEX0Z1Vmx0UC1vOENRWS1JUzJjZVhQSjhjZEVJX2k4LTkxNlZWUEtGbUl5dXdSbmp0QjNoMXk5ZVRGbHRuVVBubm5F?oc=5",
+   "fonte": "Investiga MS",
+   "escopo": "br",
+   "publicado_em": "2026-10-30T07:00:00+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-br-justica",
    "categoria": "Radar por palavras-chave",
    "tema": "Notícia sobre antissemitismo e temas correlatos"
   },
