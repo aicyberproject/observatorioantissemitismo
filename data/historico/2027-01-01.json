@@ -2,16 +2,56 @@
  "esquema": "instantaneo-diario/1",
  "dia": "2027-01-01",
  "semana_iso": "2026-S53",
- "atualizado_em": "2027-01-01T12:29:01+00:00",
+ "atualizado_em": "2027-01-01T21:14:05+00:00",
  "fontes_consultadas": 21,
  "fontes_com_falha": [
   "The Times of Israel: HTTPError",
   "Supremo Tribunal Federal: HTTPError"
  ],
- "total": 80,
- "no_brasil": 18,
- "no_mundo": 62,
+ "total": 86,
+ "no_brasil": 20,
+ "no_mundo": 66,
  "itens": [
+  {
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOTmhlQlRPakl2ZGFUdERiXzQ2RnJoemhuMUVwRlcyeVJ4Z1JERkk0YmFrdWNqdmtsbExyc0F4Wl9NaHVjeGNyelZSaUhWZGtXS0ZPME5ub0FMSDN5Y2tETVFKR0c2LW12SXdFOTVDbG9hTGdKM0IwVmQ3U1RDbFNCSUg1dzk1QXJRYUF0RTEwNXZoUQ?oc=5",
+   "fonte": "Itón Gadol",
+   "escopo": "mundo",
+   "publicado_em": "2027-01-01T19:19:00+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-es",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdTdwQWpUOUdKTnp1MGZ1NWI1Vy1ENk0wSG1UNzR4cFNuNlhlN3pJdWxLSl9uMTgzcW5pSl9nUDlkQzZtZzctaXNnRjNtSDlYUGUtaTF1bGVWOFNyUDFWQmJKVm9PbnRUTURodWdkN0YzeFUwM3NSRDZ6ZTAxUGJGX192ZDhUU0t3TGUyLVNBV3pVTkhEaVlnaGwzX0NwSTJ1Yk5NMXlZQzlJbjdU?oc=5",
+   "fonte": "JNS",
+   "escopo": "mundo",
+   "publicado_em": "2027-01-01T17:03:03+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-es",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://www.jpost.com/diaspora/article-920052",
+   "fonte": "The Jerusalem Post — Diaspora",
+   "escopo": "mundo",
+   "publicado_em": "2027-01-01T17:02:44+00:00",
+   "via": null,
+   "feed": "jpost",
+   "categoria": "Imprensa especializada",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://forward.com/fast-forward/871413/nyc-judge-gives-mamdani-30-days-to-submit-documents-behind-antisemitism-executive-orders/",
+   "fonte": "The Forward",
+   "escopo": "mundo",
+   "publicado_em": "2027-01-01T14:12:02+00:00",
+   "via": null,
+   "feed": "fwd",
+   "categoria": "Imprensa especializada",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
   {
    "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOdVB3amxGNEhhbW9rdHpPalVuX2tfSC1JbU5KTTZYSW9TWjByZW5DSGFDWU9fNWtzV2JHRlpSY25BMHFWaVJtbUJidjRwZUh2aGdIWTJmcUgtYWRGTkd2NEJtQjR5TENISVdsdHdWNTZrOUh5UThuRG1EWmJaY284T19fYkotdXdCMVY3WmJoZTc5a2dZejN6MU5GNzh3Qk5tamFQMnNMbHpGVFdyMHpqNVF6TWNrSVFWVWZUeTJLVVV4VWFvUk14V05wQU53bFJCQ1FNeUhEelE5bHR1ZFdqSTk4R3JnMU1jRTBGMXNIaUNESUJKYi1KMzZvOENIclIzOWNwU1poSFB1dw?oc=5",
    "fonte": "i24NEWS",
@@ -593,6 +633,16 @@
    "tema": "Notícia sobre antissemitismo e temas correlatos"
   },
   {
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNM0t4ZzlycnM3cmdSYXRoZXhzZ09Xc1lrZEJVb1cwRDFfR2pGSEwwamlxMDRLdE5mVS1uNzQwM2ViTGlwTXB2S3lkblBaTTFiaWp5U2dpWlFJNllNTWRtQmdONlZsWGpXMHg4WndHUTh2bUNoVmhJVjZiV2FYREJTZU9KZll3X3dDZUJlOUtLUWhOV2ctTm85YkZ1NXNSMExxY1JIQ2VtQUVjR1A5MHc?oc=5",
+   "fonte": "Revista Raça Brasil",
+   "escopo": "br",
+   "publicado_em": "2026-12-17T18:00:00+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-br-justica",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
    "link": "https://standwithus.com/news/standwithus-celebrates-25-years-of-international-growth-and-supporting-israel-and-combating-antisemitism/",
    "fonte": "StandWithUs",
    "escopo": "mundo",
@@ -759,6 +809,16 @@
    "publicado_em": "2026-11-17T08:00:00+00:00",
    "via": "Google Notícias",
    "feed": "radar-es",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUm1xeGwxRnJSbE9ybFB2TlV5aWR4ZXdKeElaMWU0d0gwYVlJai1qLVZIb1hsa1RvX1MyQmVDdzdMWEFJVjNJRzNPcEFZM2FZWFhhZXFxTi1fU2dSVHYxTkJ1MVlLdC1Rb3pTNEVPNjV3MU1wa25LN3ZhV1FxLWJ4Q3BieVl3dlE0RERuWnJuczQ5eXVNaF9CWVY2S1Q2eVUyeThlWFNOOE82bzQ?oc=5",
+   "fonte": "Agência Brasília",
+   "escopo": "br",
+   "publicado_em": "2026-11-06T08:00:00+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-br-racismo",
    "categoria": "Radar por palavras-chave",
    "tema": "Notícia sobre antissemitismo e temas correlatos"
   },
