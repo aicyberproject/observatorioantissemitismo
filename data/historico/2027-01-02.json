@@ -2,16 +2,26 @@
  "esquema": "instantaneo-diario/1",
  "dia": "2027-01-02",
  "semana_iso": "2026-S53",
- "atualizado_em": "2027-01-02T02:33:02+00:00",
+ "atualizado_em": "2027-01-02T11:15:27+00:00",
  "fontes_consultadas": 21,
  "fontes_com_falha": [
   "The Times of Israel: HTTPError",
   "Supremo Tribunal Federal: HTTPError"
  ],
- "total": 72,
- "no_brasil": 18,
- "no_mundo": 54,
+ "total": 79,
+ "no_brasil": 19,
+ "no_mundo": 60,
  "itens": [
+  {
+   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNVFQ3Y0ZaQ19pOTZRWTR5akQ4NHpxN2txbVhybWNyTmJJdkItNTNRdjB0d3lLcGlPWG5rcXVjM084VnI1Y1JnU09fb3lDd1ozUmkxaGJwU2hhUEJrNGJqZ21HN3RuTVlJV05xc0RWeEEyc0hDNVVERzBJcVZBelN1UnU0NGwtcWRHNmxubVliRFV6WE5jT3FOY1haM0tKRnRzT1VEZmdONVY0WW5tYnZrSzN2eVBLdVNwcG1xZmVSQklBU1NpOEVlM3VRZWd5UllaRnpydG1tMkdJSmh3TnQ1VVpmSWZXdG01SHBxTEpRaGIxT0VL?oc=5",
+   "fonte": "LancasterOnline",
+   "escopo": "mundo",
+   "publicado_em": "2027-01-02T10:00:00+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-en",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
   {
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOdlNCV3ZCbS1TM0hrS3lURlllMGlSbnRGcGtNSVl2QWNOS19ybkdETDJLRW5zanBTZ3dOdUxna0IybWJqLUVhQ3RDZnI0MDFpN3pmcU9JMFZvZV9HbGRNMTJ2SmFlWFJKUXpuMFpCbU53SmtubTF1dzFma1ZZWUZEQzhtOEFIMS1QM3VOOGQwVnNqOC05Q3Ftc3pNNG8?oc=5",
    "fonte": "Itón Gadol",
@@ -190,6 +200,16 @@
    "via": null,
    "feed": "jpost",
    "categoria": "Imprensa especializada",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdXZmX0lYS1RlWk9mTEh3ODh0MTBTM0NmdkVidXVWamwtQ3plRUt6eFF0Q1kwbmNhTFR6dGd6OFJhZXNvWEhvMW90UGpLc3VrZkN6ZUd1VzdkbF9JdVo2TnRqV0xYTVVLc09hamowQXR5LWRZOWctNllKUFRIcV9WOC1YM2dvZVk2NXZlTnRXRnR6TWJsNTNnOUFKNEw1dEpZQ1Q2MjhZeTg?oc=5",
+   "fonte": "Itón Gadol",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-31T19:00:42+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-es",
+   "categoria": "Radar por palavras-chave",
    "tema": "Notícia sobre antissemitismo e temas correlatos"
   },
   {
@@ -453,6 +473,16 @@
    "tema": "Notícia sobre antissemitismo e temas correlatos"
   },
   {
+   "link": "https://news.google.com/rss/articles/CBMitAJBVV95cUxOdWFxdFlVYy1Fcm50NDUtWG5abnVfV09pemtmR2E4YUpBU0dCM3lPU0c0ZS14U1gzekhnc0R4LUxyR0hjSmppMnN1cENGTkNHQmkxcFV4X3NhWDJ0YVZvNkg5RUhOdzRoTUlTLW1Eb1RoZW4ybWtveVpiUGZnd1QtRThzSldGODUxLWJSLUxBRlF5cnUyWFdiY0lubXpiNkdobnhLd2RvYndnRWdUNG9hV3NJWGh2S09wSkNlMTcyZjdwNkxkRVlUY1pmdzNEVXVKR3pNWHBqWndMbjYtdmIwTzFEbEY3NnlZa3pqdWxxbFUwUXdpUndKeFdQTmxMYmEyUWdHaTJ1UDNsbHd3OTRzV1hHRURYd1B1WFNoOGhFemF2akZCVnpWcWt3Vzd2Tmpra1hwaQ?oc=5",
+   "fonte": "Le Monde.fr",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-28T15:30:01+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-fr",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOaG9EUzF2elNpN08wQnppRVVWTGphdGdTNUNMWUxBSUVSc2hJYUowQkRQbjFHMEU1bWdRY2xWbW9ZbGZILXlwN3VDcXd4LUYxbHF3Z3FqdU52NWlSWmZ3czBiVUpKclYzeklWeTVFSlB1dEsycHpJdWM0WGRRbENUaE1pTms0UmV6RV9DREM1MFhWSm5JWWx0NDdLUHlTTUV3Y0Jwa0ZSS2c1cGlNcTJGU1lhZ1VPVXc1SHhvbklB?oc=5",
    "fonte": "Jewish Telegraphic Agency",
    "escopo": "mundo",
@@ -510,6 +540,26 @@
    "via": null,
    "feed": "swu",
    "categoria": "Observatórios e entidades",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNUmRrVEpVNTNKOHRXXzNvRVY1VldYQnU4b0F5d1lWYy0wYVBOTFJuQmMyZVhmZzRZSXRxbmtvX3doOHhma3BQTXdWTUNoSk9iX0pHOXpfWkVNMWF1djlNTjhGaGUyTDFkbVpZWW04dWZsekF1Z2JlVUs5VndybW16RnBuWGNMWkZZZ3ZMajE4VVhWY3Y1SVZucjNJU2htNlNkdWhTWjV0cU96eGU2OEtLLUdDQXlrb3VoYzZJOFN3VVVob1JIQ1lEek9FUmJjRDMtYmN6dUNsMUY1Qk1ZcXV4dExqTXkxNVZ5SGVj?oc=5",
+   "fonte": "franceinfo",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-18T08:00:00+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-fr",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNM0t4ZzlycnM3cmdSYXRoZXhzZ09Xc1lrZEJVb1cwRDFfR2pGSEwwamlxMDRLdE5mVS1uNzQwM2ViTGlwTXB2S3lkblBaTTFiaWp5U2dpWlFJNllNTWRtQmdONlZsWGpXMHg4WndHUTh2bUNoVmhJVjZiV2FYREJTZU9KZll3X3dDZUJlOUtLUWhOV2ctTm85YkZ1NXNSMExxY1JIQ2VtQUVjR1A5MHc?oc=5",
+   "fonte": "Revista Raça Brasil",
+   "escopo": "br",
+   "publicado_em": "2026-12-17T18:00:00+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-br-justica",
+   "categoria": "Radar por palavras-chave",
    "tema": "Notícia sobre antissemitismo e temas correlatos"
   },
   {
@@ -573,6 +623,16 @@
    "tema": "Notícia sobre antissemitismo e temas correlatos"
   },
   {
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOYWotRmM0MXB5TnI5Y1hlZmZDWktFOWl5LWRJRl92TmhjbjRRWExWVnpUZnJDR2tJdHh1MFQ4VnQ3b0daRklkQ2JQSEZ0dlRGMVYwS3ZJUktTUmIzcFcybnVvWVY2ZXFzREVvWlZfSXQ3SHo0Qmc5b3oyVUxvM3pNemg4eTBDUDZlcVJVNm1MQTNqcTJJTExpVTEwVkQzUHFMdFpvcDVtVEVPTm5BX05jY19ld3lCNERucUtKRXhXQ0VKd0JNUmVSbmM1ZnQ0TWtKLVRv?oc=5",
+   "fonte": "La Nación",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-12T08:00:00+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-es",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdkVQWTlSZWNUUy03aldVTDlISFNkeU9LT0RwdWwwYnF2UWxpdVYtZmp6Wmx5Sk85WE9xVHZFM1pWSEpxalNzZmZUUnRpYVFpUU9GTDFwWDJlaHhoVmhOS0VmTWduejFNSmFMWWszdmZ4NXJsM3czLV9rOURaeHZmR2RMdGhYYUpOVFJmZXFn?oc=5",
    "fonte": "The Atlantic",
    "escopo": "mundo",
@@ -589,6 +649,16 @@
    "publicado_em": "2026-12-11T08:00:00+00:00",
    "via": "Google Notícias",
    "feed": "radar-es",
+   "categoria": "Radar por palavras-chave",
+   "tema": "Notícia sobre antissemitismo e temas correlatos"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNmo4UWlwNFBuYVY4TWk2d05fckppQktwMVNkM3J4RVU3UWFIa2VVcE5VWnBwQl9xM2N0WU9HamtXUjlQS19Ec2JTMF9SeUo1S2pfazZhR08yN3gzVmtvbWNVRmhRODRKMmZhRWw0NTNjR0dhSzR0UVI4WXJfVlBzdHJma2NBbEFQY2RWSDRKcF9IZ1BTZTlhbVFKMjNsdnVOaDFRRGZqaXU?oc=5",
+   "fonte": "LCP-Assemblée nationale",
+   "escopo": "mundo",
+   "publicado_em": "2026-12-10T08:00:00+00:00",
+   "via": "Google Notícias",
+   "feed": "radar-fr",
    "categoria": "Radar por palavras-chave",
    "tema": "Notícia sobre antissemitismo e temas correlatos"
   },
